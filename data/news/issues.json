@@ -1,6 +1,165 @@
 {
   "issues": [
     {
+      "date": "2026-11-30",
+      "generatedAt": "2026-11-30T08:01:02+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$60 425",
+          "change": "+1.97%",
+          "dir": "up"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 674.72",
+          "change": "+1.97%",
+          "dir": "up"
+        },
+        {
+          "label": "SOL",
+          "value": "$71.98",
+          "change": "+2.37%",
+          "dir": "up"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "Индийский конкурент Lovable и Replit закрывается",
+              "summary": "Индийский стартап Rocket, конкурент Lovable и Replit, объявил о закрытии. Проект поддерживали Accel и Salesforce Ventures. По словам компании, после отмены инвесторами запланированного раунда финансирования у неё оставалось всего несколько месяцев запаса средств.",
+              "source": "TechCrunch",
+              "time": "12 часов назад",
+              "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+              "image": "/news/2026-11-30/ab5e1d380a.webp"
+            },
+            {
+              "title": "Носимую электронику приближают к телу человека",
+              "summary": "Два стартапа изучают следующую границу носимых технологий, размещая электронику непосредственно на глазу и коже.",
+              "source": "TechCrunch",
+              "time": "6 часов назад",
+              "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+              "image": "/news/2026-11-30/cc89761acf.webp"
+            },
+            {
+              "title": "ИИ не стоит использовать для тайной записи свиданий",
+              "summary": "Хедж-фонд-менеджер, одержимый оптимизацией романтических поисков, тайно записывал свои свидания.",
+              "source": "TechCrunch",
+              "time": "7 часов назад",
+              "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+              "image": "/news/2026-11-30/bffeba8e8f.webp"
+            },
+            {
+              "title": "Криптографы создают группу на фоне слухов об ИИ",
+              "summary": "Группа из 21 исследователя, включая специалистов из Stanford, MIT и Johns Hopkins, будет проверять сообщения о прорывах ИИ в шифровании; Coinbase не нашла доказательств непосредственной угрозы безопасности криптовалют.",
+              "source": "CoinDesk",
+              "time": "10 часов назад",
+              "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+              "image": "/news/2026-11-30/654976fea8.jpg"
+            }
+          ]
+        },
+        {
+          "id": "crypto",
+          "kicker": "Криптовалюты",
+          "items": [
+            {
+              "title": "В Латвии оценили российский криптоповорот и санкции",
+              "summary": "Заместитель главы Paulis Iļjenkovs заявил, что сеть A7 не замедлилась после американского обозначения, и отметил нагрузку на рабочую группу ЕС.",
+              "source": "CoinDesk",
+              "time": "5 часов назад",
+              "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+              "image": "/news/2026-11-30/a545a9a131.jpg"
+            },
+            {
+              "title": "Судебные споры вокруг рынков предсказаний займут время",
+              "summary": "Два штата пытались запретить Kalshi на своей территории, и один из них добился успеха на прошлой неделе.",
+              "source": "CoinDesk",
+              "time": "6 часов назад",
+              "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+              "image": "/news/2026-11-30/c49a7ea55a.jpg"
+            },
+            {
+              "title": "Криптографы создают группу для проверки слухов об ИИ",
+              "summary": "В группу из 21 участника вошли исследователи Stanford, MIT и Johns Hopkins. Coinbase заявляет, что не нашла доказательств непосредственной угрозы безопасности криптовалют.",
+              "source": "CoinDesk",
+              "time": "10 часов назад",
+              "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+              "image": "/news/2026-11-30/654976fea8.jpg"
+            },
+            {
+              "title": "CZ отверг сериал Netflix об FTX",
+              "summary": "Бывший CEO Binance Changpeng Zhao назвал сериал «The Altruists» «возмутительно ложным» и сказал, что был шокирован клипами в X.",
+              "source": "CoinDesk",
+              "time": "15 часов назад",
+              "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+              "image": "/news/2026-11-30/5c019c9fe6.jpg"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Народная партия заявила о победе на выборах в Испании",
+              "summary": "Народная партия и ультраправая Vox могут получить большинство мест, если договорятся о коалиции.",
+              "source": "BBC",
+              "time": "1 час назад",
+              "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "title": "Ким Чен Ын поедет в Китай",
+              "summary": "По данным государственных СМИ, это будет его вторая встреча с Си Цзиньпином в этом году после визита Си в Пхеньян в июне.",
+              "source": "BBC",
+              "time": "только что",
+              "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "title": "Суд над Дутерте в МУС: что важно знать",
+              "summary": "Бывший президент Филиппин предстаёт перед Международным уголовным судом по обвинению в преступлениях против человечности; BBC объясняет контекст.",
+              "source": "BBC",
+              "time": "2 часа назад",
+              "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "title": "Землетрясение магнитудой 5,0 затронуло Лос-Анджелес",
+              "summary": "В аэропорту LAX разбились окна, некоторые магазины и жители сообщили о повреждениях; после толчка были афтершоки.",
+              "source": "BBC",
+              "time": "вчера",
+              "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-11-30/090cd6c8c9.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$60 425"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 674.72"
+        },
+        {
+          "label": "SOL",
+          "value": "$71.98"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "CoinDesk",
+        "TechCrunch"
+      ]
+    },
+    {
       "date": "2026-11-28",
       "generatedAt": "2026-11-28T08:28:58+04:00",
       "title": "Сводка дня",
