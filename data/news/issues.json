@@ -1,6 +1,167 @@
 {
   "issues": [
     {
+      "date": "2026-12-01",
+      "generatedAt": "2026-12-01T08:01:09+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$60 449",
+          "change": "+0.07%",
+          "dir": "up"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 704.11",
+          "change": "+1.78%",
+          "dir": "up"
+        },
+        {
+          "label": "SOL",
+          "value": "$73.78",
+          "change": "+2.52%",
+          "dir": "up"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "OpenAI призвала ограничить суперинтеллект",
+              "summary": "Спустя несколько часов после того, как Дарио Амодеи предложил законы для сдерживания развития ИИ, Сэм Альтман и Грег Брокман призвали ограничить суперинтеллект. При этом они не предложили роли государства и механизмов принуждения. Детали инициативы не раскрываются.",
+              "source": "TechCrunch",
+              "time": "7 часов назад",
+              "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+              "image": "/news/2026-12-01/2ba6e89eb1.webp"
+            },
+            {
+              "title": "Anthropic отложила следующую модель",
+              "summary": "Anthropic отложила предобучение следующей модели на шесть недель. Критики утверждают, что лоббирование компании и утечка законопроекта расходятся с этим решением.",
+              "source": "TechCrunch",
+              "time": "12 часов назад",
+              "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+              "image": "/news/2026-12-01/f835f19ea2.webp"
+            },
+            {
+              "title": "Google изменила политику обучения ИИ",
+              "summary": "Google отступила от спорной политики обучения ИИ после критики потребительских организаций и расследования юрфирмы.",
+              "source": "TechCrunch",
+              "time": "11 часов назад",
+              "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+              "image": "/news/2026-12-01/92f5c59347.webp"
+            },
+            {
+              "title": "Apple договорилась с издателями для Siri",
+              "summary": "Apple заключила сделки с крупными медиабрендами и местными изданиями, чтобы сделать Siri полезнее с помощью ИИ. Другие ИИ-компании при этом сталкиваются с исками из-за использования новостного контента.",
+              "source": "TechCrunch",
+              "time": "13 часов назад",
+              "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+              "image": "/news/2026-12-01/5f7e63feb7.webp"
+            }
+          ]
+        },
+        {
+          "id": "crypto",
+          "kicker": "Криптовалюты",
+          "items": [
+            {
+              "title": "Claude и криптография: Bitcoin и Ethereum защищены",
+              "summary": "Статья, подготовленная с участием Claude от Anthropic, посвящена решётчатой криптографии — потенциальной защите от квантовых компьютеров. Исследователи заявили, что она не угрожает Bitcoin.",
+              "source": "CoinDesk",
+              "time": "7 часов назад",
+              "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+              "image": "/news/2026-12-01/539f08d68f.jpg"
+            },
+            {
+              "title": "CFTC приблизилась к полному составу",
+              "summary": "Комитет Сената США продвинул двух кандидатов в CFTC к окончательному голосованию. Комиссия может перестать быть органом с одним членом.",
+              "source": "CoinDesk",
+              "time": "5 часов назад",
+              "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+              "image": "/news/2026-12-01/4f8eabd04c.jpg"
+            },
+            {
+              "title": "В Малайзии запустили биткоин-ETF по шариату",
+              "summary": "В Малайзии появился первый спотовый биткоин-ETF для розничных инвесторов с шариатским одобрением. Прежние фонды были доступны только квалифицированным инвесторам.",
+              "source": "CoinDesk",
+              "time": "13 часов назад",
+              "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+              "image": "/news/2026-12-01/7cc7ab96ed.jpg"
+            },
+            {
+              "title": "Фонд Binance остался без биткоина",
+              "summary": "Binance вывела последние 7 500 BTC из фонда защиты пользователей, сославшись на неназванное регуляторное требование. В фонд вернули $500 млн в USDC — ниже установленного самой компанией минимума в $800 млн.",
+              "source": "CoinDesk",
+              "time": "15 часов назад",
+              "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
+              "image": "/news/2026-12-01/8f7497cdef.jpg"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Суд приостановил казнь Хасана",
+              "summary": "Судья в США приостановил запланированную на 3 декабря казнь Нидала Хасана через расстрел. Он был осуждён за нападение на базе Форт-Худ в 2009 году, где погибли 13 безоружных военных.",
+              "source": "BBC",
+              "time": "4 часа назад",
+              "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-01/2ab2a94cee.jpg"
+            },
+            {
+              "title": "Испанские правые ищут коалицию",
+              "summary": "После поражения на выборах премьер-министр Испании уходит с поста лидера партии. Народная партия Альберто Нуньеса Фейхоо может получить большинство, если договорится с антииммиграционной Vox.",
+              "source": "BBC",
+              "time": "12 часов назад",
+              "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-01/b476f8de44.jpg"
+            },
+            {
+              "title": "Дутерте не признал вину",
+              "summary": "Бывший президент Филиппин Родриго Дутерте не признал вину на процессе по обвинению в преступлениях против человечности. Ему вменяют три эпизода убийств и покушений, связанных с кампанией против наркотиков.",
+              "source": "BBC",
+              "time": "11 часов назад",
+              "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-01/bc08551930.jpg"
+            },
+            {
+              "title": "Лос-Анджелес готовится к шторму",
+              "summary": "Лос-Анджелес готовится к мощному зимнему шторму с угрозой для жизни и вспышками наводнений. Это происходит через несколько дней после землетрясения и рекордных волн в Калифорнии.",
+              "source": "BBC",
+              "time": "2 часа назад",
+              "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$60 449"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 704.11"
+        },
+        {
+          "label": "SOL",
+          "value": "$73.78"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "CoinDesk",
+        "TechCrunch"
+      ]
+    },
+    {
       "date": "2026-11-30",
       "generatedAt": "2026-11-30T08:01:02+04:00",
       "title": "Сводка дня",
