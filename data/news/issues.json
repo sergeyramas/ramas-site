@@ -1,6 +1,167 @@
 {
   "issues": [
     {
+      "date": "2026-12-02",
+      "generatedAt": "2026-12-02T08:05:49+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$59 809",
+          "change": "−1.13%",
+          "dir": "down"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 664.36",
+          "change": "−2.28%",
+          "dir": "down"
+        },
+        {
+          "label": "SOL",
+          "value": "$72.43",
+          "change": "−1.92%",
+          "dir": "down"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "The unfolding Jensen Huang scandal: a timeline",
+              "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+              "source": "TechCrunch",
+              "time": "4 ч назад",
+              "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+              "image": "/news/2026-12-02/1d4e632921.webp"
+            },
+            {
+              "title": "You can now use Claude by talking to your Apple Watch",
+              "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+              "source": "TechCrunch",
+              "time": "5 ч назад",
+              "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+              "image": "/news/2026-12-02/58ae115bcd.jpg"
+            },
+            {
+              "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+              "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+              "source": "TechCrunch",
+              "time": "6 ч назад",
+              "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+              "image": "/news/2026-12-02/4bf7fccf28.webp"
+            },
+            {
+              "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+              "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+              "source": "TechCrunch",
+              "time": "7 ч назад",
+              "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+              "image": "/news/2026-12-02/a5f58c414f.webp"
+            }
+          ]
+        },
+        {
+          "id": "crypto",
+          "kicker": "Криптовалюты",
+          "items": [
+            {
+              "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+              "summary": "The Senate Banking Committee voted to advance a Democrat and Republican pick to join the current two Republicans on the Securities and Exchange Commission.",
+              "source": "CoinDesk",
+              "time": "6 ч назад",
+              "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+              "image": "/news/2026-12-02/0a4300d797.jpg"
+            },
+            {
+              "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
+              "summary": "World Liberty Financial said it repaid all debt secured by its WLFI token and withdrew all WLFI collateral from the Dolomite lending pool without selling any of the tokens.",
+              "source": "CoinDesk",
+              "time": "11 ч назад",
+              "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
+              "image": "/news/2026-12-02/048bee184f.jpg"
+            },
+            {
+              "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
+              "summary": "Internal records show Binance knew about suspicious transactions involving a Latin American executive more than a year before firing him, the New York Times said.",
+              "source": "CoinDesk",
+              "time": "12 ч назад",
+              "url": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
+              "image": "/news/2026-12-02/1abeda95f4.jpg"
+            },
+            {
+              "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
+              "summary": "Nvidia CEO Jensen Huang defended his firm but acknowledged personal failings in prepared remarks ahead of Tuesday's closed-door briefing before members of Congress.",
+              "source": "CoinDesk",
+              "time": "12 ч назад",
+              "url": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
+              "image": "/news/2026-12-02/d034f336c2.jpg"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+              "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+              "source": "BBC",
+              "time": "7 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-02/5a6d3676b4.png"
+            },
+            {
+              "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+              "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+              "source": "BBC",
+              "time": "14 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-02/373c5a48c4.png"
+            },
+            {
+              "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+              "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
+              "source": "BBC",
+              "time": "12 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-02/09cd53a280.jpg"
+            },
+            {
+              "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+              "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+              "source": "BBC",
+              "time": "10 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-02/44d068d4dd.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$59 809"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 664.36"
+        },
+        {
+          "label": "SOL",
+          "value": "$72.43"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "CoinDesk",
+        "TechCrunch"
+      ]
+    },
+    {
       "date": "2026-12-01",
       "generatedAt": "2026-12-01T08:01:09+04:00",
       "title": "Сводка дня",
