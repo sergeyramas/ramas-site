@@ -1,6 +1,166 @@
 {
   "issues": [
     {
+      "date": "2026-12-04",
+      "generatedAt": "2026-12-04T08:31:28+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$52 049",
+          "change": "−11.98%",
+          "dir": "down"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 588.31",
+          "change": "−4.28%",
+          "dir": "down"
+        },
+        {
+          "label": "SOL",
+          "value": "$67.97",
+          "change": "−4.48%",
+          "dir": "down"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+              "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+              "source": "TechCrunch",
+              "time": "3 ч назад",
+              "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+              "image": "/news/2026-12-04/8b6fa013ca.webp"
+            },
+            {
+              "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+              "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+              "source": "TechCrunch",
+              "time": "4 ч назад",
+              "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+              "image": "/news/2026-12-04/65c68bfa98.webp"
+            },
+            {
+              "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+              "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+              "source": "TechCrunch",
+              "time": "6 ч назад",
+              "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+              "image": "/news/2026-12-04/7b3f4e6407.jpg"
+            },
+            {
+              "title": "The most important indicator in AI hasn’t turned red yet",
+              "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+              "source": "TechCrunch",
+              "time": "8 ч назад",
+              "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+              "image": "/news/2026-12-04/7f7949af0e.webp"
+            }
+          ]
+        },
+        {
+          "id": "crypto",
+          "kicker": "Криптовалюты",
+          "items": [
+            {
+              "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+              "summary": "\"We are making the availability of post-quantum signatures in Bitcoin our top priority,\" said a group of Bitcoin Core developers.",
+              "source": "CoinDesk",
+              "time": "6 ч назад",
+              "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+              "image": "/news/2026-12-04/89a541c1c5.png"
+            },
+            {
+              "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+              "summary": "The U.S. derivatives regulator has historically only dealt with institutions but is now proposing protections for regular people's direct financial exposure.",
+              "source": "CoinDesk",
+              "time": "10 ч назад",
+              "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+              "image": "/news/2026-12-04/7700380177.jpg"
+            },
+            {
+              "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+              "summary": "Cryptographers and industry leaders emphasized that blockchain assets face no immediate threat, viewing Thursday's selloff as an overreaction.",
+              "source": "CoinDesk",
+              "time": "11 ч назад",
+              "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+              "image": "/news/2026-12-04/860c9bc1c4.jpg"
+            },
+            {
+              "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+              "summary": "",
+              "source": "CoinDesk",
+              "time": "12 ч назад",
+              "url": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+              "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+              "source": "BBC",
+              "time": "5 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-04/91357d3317.jpg"
+            },
+            {
+              "title": "Carney abandons 2030 climate target as his major projects bill advances",
+              "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+              "source": "BBC",
+              "time": "2 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-04/c87da565e9.jpg"
+            },
+            {
+              "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+              "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+              "source": "BBC",
+              "time": "6 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-04/7dac2d359b.jpg"
+            },
+            {
+              "title": "Number of billionaires hits record high, banking giant says",
+              "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+              "source": "BBC",
+              "time": "2 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-04/79520cdcc4.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$52 049"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 588.31"
+        },
+        {
+          "label": "SOL",
+          "value": "$67.97"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "CoinDesk",
+        "TechCrunch"
+      ]
+    },
+    {
       "date": "2026-12-03",
       "generatedAt": "2026-12-03T08:00:54+04:00",
       "title": "Сводка дня",
