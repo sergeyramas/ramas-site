@@ -1,6 +1,128 @@
 {
   "issues": [
     {
+      "date": "2026-12-05",
+      "generatedAt": "2026-12-05T08:01:09+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$44 080",
+          "change": "−15.18%",
+          "dir": "down"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 388.05",
+          "change": "−12.53%",
+          "dir": "down"
+        },
+        {
+          "label": "SOL",
+          "value": "$56.23",
+          "change": "−17.33%",
+          "dir": "down"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+              "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+              "source": "TechCrunch",
+              "time": "3 ч назад",
+              "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+              "image": "/news/2026-12-05/b60826091a.webp"
+            },
+            {
+              "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+              "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+              "source": "TechCrunch",
+              "time": "4 ч назад",
+              "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+              "image": "/news/2026-12-05/dde2fffd59.jpg"
+            },
+            {
+              "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+              "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+              "source": "TechCrunch",
+              "time": "6 ч назад",
+              "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+              "image": "/news/2026-12-05/0e8759300a.webp"
+            },
+            {
+              "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+              "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+              "source": "TechCrunch",
+              "time": "7 ч назад",
+              "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+              "image": "/news/2026-12-05/a37aed59ac.webp"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "Five killed in explosion at Russian nuclear centre, officials say",
+              "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+              "source": "BBC",
+              "time": "10 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-05/21a6cb4d89.jpg"
+            },
+            {
+              "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+              "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+              "source": "BBC",
+              "time": "1 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-05/cbe6a091e3.jpg"
+            },
+            {
+              "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+              "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+              "source": "BBC",
+              "time": "0 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-05/b321d7bd11.jpg"
+            },
+            {
+              "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+              "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+              "source": "BBC",
+              "time": "9 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-05/67ddbe5605.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$44 080"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 388.05"
+        },
+        {
+          "label": "SOL",
+          "value": "$56.23"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch"
+      ]
+    },
+    {
       "date": "2026-12-04",
       "generatedAt": "2026-12-04T08:31:28+04:00",
       "title": "Сводка дня",
