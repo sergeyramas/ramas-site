@@ -1,6 +1,128 @@
 {
   "issues": [
     {
+      "date": "2026-12-06",
+      "generatedAt": "2026-12-06T08:05:03+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$44 241",
+          "change": "+0.24%",
+          "dir": "up"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 395.14",
+          "change": "+0.30%",
+          "dir": "up"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.29",
+          "change": "+5.08%",
+          "dir": "up"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+              "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+              "source": "TechCrunch",
+              "time": "8 ч назад",
+              "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+              "image": "/news/2026-12-06/03ab832ce1.webp"
+            },
+            {
+              "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+              "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+              "source": "TechCrunch",
+              "time": "9 ч назад",
+              "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+              "image": "/news/2026-12-06/ad0bab3d15.webp"
+            },
+            {
+              "title": "Jensen Huang does not recall",
+              "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+              "source": "TechCrunch",
+              "time": "11 ч назад",
+              "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+              "image": "/news/2026-12-06/8925283b2a.webp"
+            },
+            {
+              "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+              "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+              "source": "TechCrunch",
+              "time": "27 ч назад",
+              "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+              "image": "/news/2026-12-06/b60826091a.webp"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "US military executes Fort Hood attacker by firing squad",
+              "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+              "source": "BBC",
+              "time": "6 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-06/6b1a785933.jpg"
+            },
+            {
+              "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+              "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+              "source": "BBC",
+              "time": "1 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-06/2e85b3299b.png"
+            },
+            {
+              "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+              "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+              "source": "BBC",
+              "time": "18 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-06/c9f14771e0.jpg"
+            },
+            {
+              "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+              "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+              "source": "BBC",
+              "time": "7 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-06/5a3726782f.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$44 241"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 395.14"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.29"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch"
+      ]
+    },
+    {
       "date": "2026-12-05",
       "generatedAt": "2026-12-05T08:01:09+04:00",
       "title": "Сводка дня",
