@@ -1,6 +1,127 @@
 {
   "issues": [
     {
+      "date": "2026-12-07",
+      "generatedAt": "2026-12-07T08:10:47+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$47 193",
+          "change": "+6.71%",
+          "dir": "up"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 468.00",
+          "change": "+5.32%",
+          "dir": "up"
+        },
+        {
+          "label": "SOL",
+          "value": "$61.39",
+          "change": "+3.94%",
+          "dir": "up"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+              "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+              "source": "TechCrunch",
+              "time": "6 ч назад",
+              "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+              "image": "/news/2026-12-07/f336363ab7.webp"
+            },
+            {
+              "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+              "summary": "This was probably inevitable.",
+              "source": "TechCrunch",
+              "time": "7 ч назад",
+              "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+              "image": "/news/2026-12-07/1280a6591c.webp"
+            },
+            {
+              "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+              "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+              "source": "TechCrunch",
+              "time": "8 ч назад",
+              "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+              "image": "/news/2026-12-07/ab3860f6a0.jpg"
+            },
+            {
+              "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+              "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+              "source": "TechCrunch",
+              "time": "11 ч назад",
+              "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+              "image": "/news/2026-12-07/e6b718ed38.webp"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "Eisenkot says he's ready to form Israeli government",
+              "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+              "source": "BBC",
+              "time": "2 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-07/14a8d80776.jpg"
+            },
+            {
+              "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+              "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+              "source": "BBC",
+              "time": "3 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-07/c2be529a29.jpg"
+            },
+            {
+              "title": "One year on from Bondi Beach shooting, Australia remembers",
+              "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+              "source": "BBC",
+              "time": "15 ч назад",
+              "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "title": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
+              "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+              "source": "BBC",
+              "time": "0 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-07/5b7ca63d52.png"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$47 193"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 468.00"
+        },
+        {
+          "label": "SOL",
+          "value": "$61.39"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch"
+      ]
+    },
+    {
       "date": "2026-12-06",
       "generatedAt": "2026-12-06T08:05:03+04:00",
       "title": "Сводка дня",
