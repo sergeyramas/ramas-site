@@ -1,6 +1,126 @@
 {
   "issues": [
     {
+      "date": "2026-12-08",
+      "generatedAt": "2026-12-08T08:13:00+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$46 996",
+          "change": "−0.31%",
+          "dir": "down"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 437.52",
+          "change": "−2.05%",
+          "dir": "down"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.27",
+          "change": "−3.26%",
+          "dir": "down"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "Instinct and DoorDash team up for agent-led deliveries",
+              "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+              "source": "TechCrunch",
+              "time": "5 ч назад",
+              "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+              "image": "/news/2026-12-08/b9c85b8a18.jpg"
+            },
+            {
+              "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+              "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+              "source": "TechCrunch",
+              "time": "7 ч назад",
+              "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+              "image": "/news/2026-12-08/9b4ea3bd6d.webp"
+            },
+            {
+              "title": "Suno wants to redefine what counts as AI-generated music with new label",
+              "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+              "source": "TechCrunch",
+              "time": "8 ч назад",
+              "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+              "image": "/news/2026-12-08/9c635c989e.webp"
+            },
+            {
+              "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+              "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+              "source": "TechCrunch",
+              "time": "12 ч назад",
+              "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+              "image": "/news/2026-12-08/01fef3f406.webp"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+              "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+              "source": "BBC",
+              "time": "13 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-08/cdab1ff3fd.jpg"
+            },
+            {
+              "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+              "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+              "source": "BBC",
+              "time": "15 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+              "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+              "source": "BBC",
+              "time": "7 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-08/9b6061cc78.jpg"
+            },
+            {
+              "title": "Belgian murderer swaps clothes with daughter to escape prison",
+              "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
+              "source": "BBC",
+              "time": "11 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$46 996"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 437.52"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.27"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch"
+      ]
+    },
+    {
       "date": "2026-12-07",
       "generatedAt": "2026-12-07T08:10:47+04:00",
       "title": "Сводка дня",
