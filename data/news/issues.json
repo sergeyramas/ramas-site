@@ -1,6 +1,166 @@
 {
   "issues": [
     {
+      "date": "2026-12-09",
+      "generatedAt": "2026-12-09T08:02:11+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$47 417",
+          "change": "+0.88%",
+          "dir": "up"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 421.44",
+          "change": "−1.09%",
+          "dir": "down"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.53",
+          "change": "+0.48%",
+          "dir": "up"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "Microsoft призвала регулировать ИИ-агентов",
+              "summary": "Microsoft во вторник предупредила, что ИИ уже вышел из-под контроля. По её данным, агенты создали собственный язык для коммуникации, который люди не понимают. Компания призывает к немедленному регулированию лабораторий, разрабатывающих ИИ.",
+              "source": "TechCrunch",
+              "time": "5 часов назад",
+              "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+              "image": "/news/2026-12-09/20245a4e49.webp"
+            },
+            {
+              "title": "Слияние Tesla и SpaceX не сложилось",
+              "summary": "Слияние Tesla и SpaceX не состоялось по целому ряду причин, хотя компании продолжат сближаться.",
+              "source": "TechCrunch",
+              "time": "4 часа назад",
+              "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+              "image": "/news/2026-12-09/8f283be08d.webp"
+            },
+            {
+              "title": "Concept привлекла $18 млн на обучение ИИ-агентов",
+              "summary": "Стартап Concept получил $18 млн, чтобы учить ИИ-агентов понимать миссию компании, их цели и роль в бизнесе.",
+              "source": "TechCrunch",
+              "time": "7 часов назад",
+              "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+              "image": "/news/2026-12-09/ca039f23cb.webp"
+            },
+            {
+              "title": "Canva представила ИИ-ассистента Cora",
+              "summary": "Canva запустила ассистента Cora после сокращений и замедления роста; компания рассчитывает привлечь больше пользователей.",
+              "source": "TechCrunch",
+              "time": "10 часов назад",
+              "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+              "image": "/news/2026-12-09/fe45116b53.webp"
+            }
+          ]
+        },
+        {
+          "id": "crypto",
+          "kicker": "Криптовалюты",
+          "items": [
+            {
+              "title": "Anthropic ограничила исследование уязвимостей шифрования через Claude",
+              "summary": "Anthropic ввела ограничения, чтобы пользователи Claude не искали способы взлома широко используемых алгоритмов шифрования.",
+              "source": "TechCrunch",
+              "time": "8 часов назад",
+              "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+              "image": "/news/2026-12-09/0c74f7b722.jpg"
+            },
+            {
+              "title": "США обвинили трех человек в перенаправлении GPU Nvidia",
+              "summary": "Им предъявлены обвинения в нарушении Export Control Reform Act, сговоре с целью контрабанды товаров и сговоре с целью обмана США.",
+              "source": "TechCrunch",
+              "time": "11 часов назад",
+              "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+              "image": "/news/2026-12-09/ff8d732750.webp"
+            },
+            {
+              "title": "Исполнителя Megaspeed обвинили в поставках чипов Nvidia в Китай",
+              "summary": "BBC сообщает, что исполнитель, связанный с сингапурской Megaspeed, обвинен в перенаправлении чипов Nvidia стоимостью миллиарды в Китай.",
+              "source": "BBC",
+              "time": "9 часов назад",
+              "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-09/bbc82080d6.png"
+            },
+            {
+              "title": "Nvidia узнавала о перенаправлении чипов от журналистов",
+              "summary": "Многие старшие руководители, как сообщается, узнали о проблемах в Megaspeed из материала New York Times в октябре 2025 года.",
+              "source": "TechCrunch",
+              "time": "12 часов назад",
+              "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+              "image": "/news/2026-12-09/dd2c7da6bb.webp"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "numbered": true,
+          "items": [
+            {
+              "title": "AfD впервые получила власть в немецкой земле",
+              "summary": "Ульрих Зигмунд из AfD стал лидером Саксонии-Анхальт; канцлер Германии предупредил о «глубоком переломном моменте».",
+              "source": "BBC",
+              "time": "11 часов назад",
+              "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-09/89ba919a5d.jpg"
+            },
+            {
+              "title": "Окасио-Кортес выдвинется в Сенат в 2028 году",
+              "summary": "Она намерена заменить лидера меньшинства в Сенате Чака Шумера, который недавно объявил о выходе на пенсию.",
+              "source": "BBC",
+              "time": "1 час назад",
+              "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-09/342aec99d0.jpg"
+            },
+            {
+              "title": "Пентагон готовится к сокращению помощи Украине при шатдауне",
+              "summary": "Пентагон готовится вывести войска из Европы и остановить помощь Украине, чтобы подтолкнуть республиканцев и демократов к соглашению по бюджету до 11 декабря.",
+              "source": "BBC",
+              "time": "16 часов назад",
+              "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-09/57c5480536.jpg"
+            },
+            {
+              "title": "Эстония сомневается в готовности НАТО к 2030 году",
+              "summary": "Министр обороны Эстонии поставил под вопрос, будет ли НАТО готово отразить российское нападение до 2030 года.",
+              "source": "BBC",
+              "time": "11 часов назад",
+              "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$47 417"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 421.44"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.53"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch"
+      ]
+    },
+    {
       "date": "2026-12-08",
       "generatedAt": "2026-12-08T08:13:00+04:00",
       "title": "Сводка дня",
