@@ -1,6 +1,127 @@
 {
   "issues": [
     {
+      "date": "2026-12-10",
+      "generatedAt": "2026-12-10T08:01:45+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$48 881",
+          "change": "+3.23%",
+          "dir": "up"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 480.61",
+          "change": "+4.26%",
+          "dir": "up"
+        },
+        {
+          "label": "SOL",
+          "value": "$60.80",
+          "change": "+2.24%",
+          "dir": "up"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+              "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+              "source": "TechCrunch",
+              "time": "2 ч назад",
+              "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+              "image": "/news/2026-12-10/df4c6874f5.webp"
+            },
+            {
+              "title": "Nvidia just issued a slew of new warnings about problems with its business",
+              "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+              "source": "TechCrunch",
+              "time": "3 ч назад",
+              "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+              "image": "/news/2026-12-10/1a0feb3547.webp"
+            },
+            {
+              "title": "Former product chief at X launches trust infrastructure startup called Foil",
+              "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+              "source": "TechCrunch",
+              "time": "6 ч назад",
+              "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+              "image": "/news/2026-12-10/a0d5e8bba7.webp"
+            },
+            {
+              "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+              "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+              "source": "TechCrunch",
+              "time": "6 ч назад",
+              "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+              "image": "/news/2026-12-10/0a521836f9.webp"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+              "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+              "source": "BBC",
+              "time": "6 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-10/125b5318b8.jpg"
+            },
+            {
+              "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+              "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+              "source": "BBC",
+              "time": "9 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-10/c0b016d990.jpg"
+            },
+            {
+              "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+              "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+              "source": "BBC",
+              "time": "7 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-10/1724b988b0.jpg"
+            },
+            {
+              "title": "Iran in public shutdown over flu outbreak and gas shortages",
+              "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+              "source": "BBC",
+              "time": "15 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$48 881"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 480.61"
+        },
+        {
+          "label": "SOL",
+          "value": "$60.80"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch"
+      ]
+    },
+    {
       "date": "2026-12-09",
       "generatedAt": "2026-12-09T08:02:11+04:00",
       "title": "Сводка дня",
