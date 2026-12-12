@@ -1,6 +1,127 @@
 {
   "issues": [
     {
+      "date": "2026-12-12",
+      "generatedAt": "2026-12-12T08:01:08+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$47 433",
+          "change": "+1.75%",
+          "dir": "up"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 456.83",
+          "change": "+0.57%",
+          "dir": "up"
+        },
+        {
+          "label": "SOL",
+          "value": "$57.69",
+          "change": "−0.45%",
+          "dir": "down"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+              "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+              "source": "TechCrunch",
+              "time": "4 ч назад",
+              "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+              "image": "/news/2026-12-12/cc07113791.webp"
+            },
+            {
+              "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+              "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+              "source": "TechCrunch",
+              "time": "7 ч назад",
+              "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+              "image": "/news/2026-12-12/258b5fbced.jpg"
+            },
+            {
+              "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+              "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+              "source": "TechCrunch",
+              "time": "12 ч назад",
+              "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+              "image": "/news/2026-12-12/cae27a30d7.jpg"
+            },
+            {
+              "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+              "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+              "source": "TechCrunch",
+              "time": "12 ч назад",
+              "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+              "image": "/news/2026-12-12/2d350c2846.webp"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+              "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+              "source": "BBC",
+              "time": "6 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+              "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+              "source": "BBC",
+              "time": "6 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-12/ca9a7cd206.jpg"
+            },
+            {
+              "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+              "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+              "source": "BBC",
+              "time": "3 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-12/aa10e84e66.jpg"
+            },
+            {
+              "title": "Senate passes funding bill to avert US government shutdown",
+              "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+              "source": "BBC",
+              "time": "0 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-12/f267dc5675.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$47 433"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 456.83"
+        },
+        {
+          "label": "SOL",
+          "value": "$57.69"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch"
+      ]
+    },
+    {
       "date": "2026-12-11",
       "generatedAt": "2026-12-11T08:01:22+04:00",
       "title": "Сводка дня",
