@@ -1,6 +1,127 @@
 {
   "issues": [
     {
+      "date": "2026-12-13",
+      "generatedAt": "2026-12-13T08:01:17+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$47 942",
+          "change": "+1.06%",
+          "dir": "up"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 470.35",
+          "change": "+0.92%",
+          "dir": "up"
+        },
+        {
+          "label": "SOL",
+          "value": "$57.53",
+          "change": "−0.29%",
+          "dir": "down"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "Google may have paused its work with data labeling startup Mercor",
+              "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+              "source": "TechCrunch",
+              "time": "7 ч назад",
+              "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+              "image": "/news/2026-12-13/1092c7a737.webp"
+            },
+            {
+              "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+              "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+              "source": "TechCrunch",
+              "time": "10 ч назад",
+              "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+              "image": "/news/2026-12-13/2f46df91b6.webp"
+            },
+            {
+              "title": "OpenAI reportedly sees major revenue slowdown",
+              "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+              "source": "TechCrunch",
+              "time": "11 ч назад",
+              "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+              "image": "/news/2026-12-13/77edadc121.jpg"
+            },
+            {
+              "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+              "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+              "source": "TechCrunch",
+              "time": "28 ч назад",
+              "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+              "image": "/news/2026-12-13/cc07113791.webp"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+              "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+              "source": "BBC",
+              "time": "2 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+              "summary": "A number of people are dead and hundreds injured, local officials say.",
+              "source": "BBC",
+              "time": "16 ч назад",
+              "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-13/2c24a87895.jpg"
+            },
+            {
+              "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+              "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+              "source": "BBC",
+              "time": "8 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-13/1fb88cff18.jpg"
+            },
+            {
+              "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+              "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+              "source": "BBC",
+              "time": "4 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-13/02ecface52.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$47 942"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 470.35"
+        },
+        {
+          "label": "SOL",
+          "value": "$57.53"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch"
+      ]
+    },
+    {
       "date": "2026-12-12",
       "generatedAt": "2026-12-12T08:01:08+04:00",
       "title": "Сводка дня",
