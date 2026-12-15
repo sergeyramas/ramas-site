@@ -1,6 +1,128 @@
 {
   "issues": [
     {
+      "date": "2026-12-15",
+      "generatedAt": "2026-12-15T08:01:03+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$45 150",
+          "change": "−4.67%",
+          "dir": "down"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 379.77",
+          "change": "−6.26%",
+          "dir": "down"
+        },
+        {
+          "label": "SOL",
+          "value": "$55.24",
+          "change": "−4.27%",
+          "dir": "down"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+              "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+              "source": "TechCrunch",
+              "time": "3 ч назад",
+              "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+              "image": "/news/2026-12-15/aa83af113e.webp"
+            },
+            {
+              "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+              "summary": "Perplexity's pivot to enterprise AI is working.",
+              "source": "TechCrunch",
+              "time": "7 ч назад",
+              "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+              "image": "/news/2026-12-15/84ba1eb00f.jpg"
+            },
+            {
+              "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+              "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+              "source": "TechCrunch",
+              "time": "8 ч назад",
+              "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+              "image": "/news/2026-12-15/dd0a1ccf9e.webp"
+            },
+            {
+              "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+              "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+              "source": "TechCrunch",
+              "time": "8 ч назад",
+              "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+              "image": "/news/2026-12-15/91f91bd975.webp"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+              "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+              "source": "BBC",
+              "time": "3 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-15/a2e16073b4.jpg"
+            },
+            {
+              "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+              "summary": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
+              "source": "BBC",
+              "time": "2 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-15/f1fc9bb796.jpg"
+            },
+            {
+              "title": "First major redesign of Euro banknotes revealed",
+              "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
+              "source": "BBC",
+              "time": "2 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-15/666189ead7.jpg"
+            },
+            {
+              "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+              "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+              "source": "BBC",
+              "time": "12 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-15/22a6fce607.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$45 150"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 379.77"
+        },
+        {
+          "label": "SOL",
+          "value": "$55.24"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch"
+      ]
+    },
+    {
       "date": "2026-12-14",
       "generatedAt": "2026-12-14T08:01:13+04:00",
       "title": "Сводка дня",
