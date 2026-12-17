@@ -1,6 +1,128 @@
 {
   "issues": [
     {
+      "date": "2026-12-17",
+      "generatedAt": "2026-12-17T08:04:43+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$45 056",
+          "change": "−0.14%",
+          "dir": "down"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 395.83",
+          "change": "−0.89%",
+          "dir": "down"
+        },
+        {
+          "label": "SOL",
+          "value": "$55.42",
+          "change": "−1.09%",
+          "dir": "down"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+              "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+              "source": "TechCrunch",
+              "time": "3 ч назад",
+              "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+              "image": "/news/2026-12-17/624cc6e8f0.jpg"
+            },
+            {
+              "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+              "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+              "source": "TechCrunch",
+              "time": "4 ч назад",
+              "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+              "image": "/news/2026-12-17/5d5f694a88.webp"
+            },
+            {
+              "title": "Google launches Titanium, its first dedicated frontier cyber model",
+              "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+              "source": "TechCrunch",
+              "time": "6 ч назад",
+              "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+              "image": "/news/2026-12-17/d475ccd61a.jpg"
+            },
+            {
+              "title": "State AGs say they don’t need new laws to rein in frontier AI",
+              "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+              "source": "TechCrunch",
+              "time": "7 ч назад",
+              "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+              "image": "/news/2026-12-17/c958c4d0f8.jpg"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+              "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+              "source": "BBC",
+              "time": "3 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-17/85d62c0eb5.jpg"
+            },
+            {
+              "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+              "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+              "source": "BBC",
+              "time": "14 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-17/09926e652a.jpg"
+            },
+            {
+              "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+              "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+              "source": "BBC",
+              "time": "3 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-17/ea69d7ea08.jpg"
+            },
+            {
+              "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+              "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+              "source": "BBC",
+              "time": "6 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-17/f1f82a8a2f.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$45 056"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 395.83"
+        },
+        {
+          "label": "SOL",
+          "value": "$55.42"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch"
+      ]
+    },
+    {
       "date": "2026-12-16",
       "generatedAt": "2026-12-16T08:44:09+04:00",
       "title": "Сводка дня",
