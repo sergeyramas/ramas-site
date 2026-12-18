@@ -20,6 +20,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -28,11 +29,22 @@ REPO = Path(__file__).resolve().parents[2]
 DATA = REPO / "data" / "news" / "issues.json"
 OC_LLM = Path.home() / ".claude" / "scripts" / "oc-llm"
 
-FEEDS = [
-    ("ai", "TechCrunch", "https://techcrunch.com/category/artificial-intelligence/feed/"),
-    ("crypto", "CoinDesk", "https://www.coindesk.com/arc/outboundfeeds/rss/"),
-    ("world", "BBC", "https://feeds.bbci.co.uk/news/world/rss.xml"),
-]
+# Источник на тему — список с приоритетом: если первый отдаёт ошибку/пусто, берём следующий.
+FEEDS = {
+    "ai": [
+        ("TechCrunch", "https://techcrunch.com/category/artificial-intelligence/feed/"),
+        ("The Verge", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"),
+    ],
+    "crypto": [
+        ("The Block", "https://www.theblock.co/rss.xml"),
+        ("Cointelegraph", "https://cointelegraph.com/rss"),
+        ("CoinDesk", "https://www.coindesk.com/arc/outboundfeeds/rss/"),
+    ],
+    "world": [
+        ("BBC", "https://feeds.bbci.co.uk/news/world/rss.xml"),
+        ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
+    ],
+}
 SECTION_TITLES = {
     "ai": "Искусственный интеллект",
     "crypto": "Криптовалюты",
@@ -120,10 +132,18 @@ def download_image(img_url: str, date: str, key: str) -> str | None:
 
 
 def fetch_feed(bucket: str, source: str, url: str, max_age_h: int) -> list[dict]:
-    try:
-        root = ET.fromstring(get(url))
-    except Exception as e:  # noqa: BLE001
-        print(f"! {source}: не удалось прочитать ленту ({e})", file=sys.stderr)
+    root = None
+    last_err = None
+    for attempt in range(2):
+        try:
+            root = ET.fromstring(get(url))
+            break
+        except Exception as e:  # noqa: BLE001
+            last_err = e
+            if attempt == 0:
+                time.sleep(3)
+    if root is None:
+        print(f"! {source}: не удалось прочитать ленту ({last_err})", file=sys.stderr)
         return []
 
     now = dt.datetime.now(dt.timezone.utc)
@@ -298,16 +318,38 @@ def main() -> int:
     args = ap.parse_args()
 
     items: list[dict] = []
-    for bucket, source, url in FEEDS:
-        got = fetch_feed(bucket, source, url, args.max_age)
-        print(f"· {source}: {len(got)} материалов")
-        items.extend(got)
+    chosen: dict[str, str] = {}
+    for bucket, sources in FEEDS.items():
+        for source, url in sources:
+            got = fetch_feed(bucket, source, url, args.max_age)
+            print(f"· {source}: {len(got)} материалов")
+            if len(got) >= 4:
+                items.extend(got)
+                chosen[bucket] = source
+                break
+            if got:
+                items.extend(got)
+                chosen.setdefault(bucket, source)
 
     if not items:
         print("нет материалов — выпуск не собираю", file=sys.stderr)
         return 1
 
     payload = ask_llm(items) or fallback(items)
+    have = {s["id"] for s in payload["sections"]}
+    for bucket, title in SECTION_TITLES.items():
+        if bucket in have:
+            continue
+        chunk = [i for i in items if i["bucket"] == bucket][:4]
+        if chunk:
+            payload["sections"].append({
+                "id": bucket,
+                "kicker": title,
+                "items": [{
+                    "title": i["title"], "summary": i["summary"], "source": i["source"],
+                    "time": f"{i['age']} ч назад" if i.get("age") is not None else "", "url": i["url"],
+                } for i in chunk],
+            })
     by_url = {i["url"]: i for i in items}
     with_images = attach_images(payload, by_url, args.date)
     print(f"· картинок: {with_images}")
