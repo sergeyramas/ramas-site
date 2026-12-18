@@ -1,6 +1,127 @@
 {
   "issues": [
     {
+      "date": "2026-12-18",
+      "generatedAt": "2026-12-18T08:00:58+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$44 707",
+          "change": "−0.78%",
+          "dir": "down"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 426.95",
+          "change": "+2.24%",
+          "dir": "up"
+        },
+        {
+          "label": "SOL",
+          "value": "$55.50",
+          "change": "+0.17%",
+          "dir": "up"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+              "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+              "source": "TechCrunch",
+              "time": "2 ч назад",
+              "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+              "image": "/news/2026-12-18/1fd9096066.webp"
+            },
+            {
+              "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+              "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+              "source": "TechCrunch",
+              "time": "3 ч назад",
+              "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+              "image": "/news/2026-12-18/7496165dde.webp"
+            },
+            {
+              "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+              "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+              "source": "TechCrunch",
+              "time": "6 ч назад",
+              "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+              "image": "/news/2026-12-18/7557cda062.jpg"
+            },
+            {
+              "title": "Mercor acknowledges customers paused projects after security incident",
+              "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+              "source": "TechCrunch",
+              "time": "7 ч назад",
+              "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+              "image": "/news/2026-12-18/6ee19beacb.webp"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+              "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+              "source": "BBC",
+              "time": "4 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+              "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+              "source": "BBC",
+              "time": "2 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-18/f860cf4db0.jpg"
+            },
+            {
+              "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+              "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+              "source": "BBC",
+              "time": "5 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-18/40c3cf6b0e.jpg"
+            },
+            {
+              "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+              "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+              "source": "BBC",
+              "time": "3 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-18/03c63dd3fb.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$44 707"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 426.95"
+        },
+        {
+          "label": "SOL",
+          "value": "$55.50"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch"
+      ]
+    },
+    {
       "date": "2026-12-17",
       "generatedAt": "2026-12-17T08:04:43+04:00",
       "title": "Сводка дня",
