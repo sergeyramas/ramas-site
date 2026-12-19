@@ -1,6 +1,167 @@
 {
   "issues": [
     {
+      "date": "2026-12-19",
+      "generatedAt": "2026-12-19T08:11:16+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$46 928",
+          "change": "+4.91%",
+          "dir": "up"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 555.10",
+          "change": "+8.96%",
+          "dir": "up"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.77",
+          "change": "+7.56%",
+          "dir": "up"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+              "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+              "source": "TechCrunch",
+              "time": "4 ч назад",
+              "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+              "image": "/news/2026-12-19/2cdcfbd5f1.webp"
+            },
+            {
+              "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+              "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+              "source": "TechCrunch",
+              "time": "6 ч назад",
+              "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+              "image": "/news/2026-12-19/0c9d9d2aa4.webp"
+            },
+            {
+              "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+              "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+              "source": "TechCrunch",
+              "time": "7 ч назад",
+              "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+              "image": "/news/2026-12-19/d62a01499d.webp"
+            },
+            {
+              "title": "OpenAI adds live video chat to ChatGPT",
+              "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+              "source": "TechCrunch",
+              "time": "12 ч назад",
+              "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+              "image": "/news/2026-12-19/2eef5e54d0.webp"
+            }
+          ]
+        },
+        {
+          "id": "crypto",
+          "kicker": "Криптовалюты",
+          "items": [
+            {
+              "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+              "summary": "The SEC said it would not recommend charges against Equiniti and Bullish as they seek to enable the conversion of traditional stock shares.",
+              "source": "The Block",
+              "time": "6 ч назад",
+              "url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
+              "image": "/news/2026-12-19/c95cbf15df.jpg"
+            },
+            {
+              "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+              "summary": "Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals.",
+              "source": "The Block",
+              "time": "7 ч назад",
+              "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+              "image": "/news/2026-12-19/33e5222c51.jpg"
+            },
+            {
+              "title": "Kalshi and five Native American tribes launch prediction-markets consortium",
+              "summary": "The partnership comes as tribal nations remain divided over prediction markets and how they should be regulated.",
+              "source": "The Block",
+              "time": "7 ч назад",
+              "url": "https://www.theblock.co/news/regulation/2026-12-18-kalshi-and-five-native-american-tribes-launch-prediction-markets-consortium-456187",
+              "image": "/news/2026-12-19/0f235574d9.jpg"
+            },
+            {
+              "title": "‘Serial liar’: Witkoff and Justin Sun continue to clash over World Liberty’s USD1 stablecoin",
+              "summary": "Sun says World Liberty's USD1 stablecoin isn't safe to hold; Witkoff calls him a \"serial liar.\" USD1 supply has fallen ~51% in two months.",
+              "source": "The Block",
+              "time": "10 ч назад",
+              "url": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+              "image": "/news/2026-12-19/8730673310.jpg"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+              "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+              "source": "BBC",
+              "time": "4 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-19/4b35dddc92.jpg"
+            },
+            {
+              "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+              "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+              "source": "BBC",
+              "time": "4 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-19/c063edf981.jpg"
+            },
+            {
+              "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+              "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+              "source": "BBC",
+              "time": "6 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-19/a23ede57b5.jpg"
+            },
+            {
+              "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+              "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+              "source": "BBC",
+              "time": "8 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-19/9b3776562e.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$46 928"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 555.10"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.77"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch",
+        "The Block"
+      ]
+    },
+    {
       "date": "2026-12-18",
       "generatedAt": "2026-12-18T11:35:16+04:00",
       "title": "Сводка дня",
