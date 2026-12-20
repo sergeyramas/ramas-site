@@ -1,6 +1,166 @@
 {
   "issues": [
     {
+      "date": "2026-12-20",
+      "generatedAt": "2026-12-20T08:19:10+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$46 407",
+          "change": "−1.34%",
+          "dir": "down"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 544.91",
+          "change": "−0.89%",
+          "dir": "down"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.31",
+          "change": "−0.82%",
+          "dir": "down"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+              "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+              "source": "TechCrunch",
+              "time": "8 ч назад",
+              "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+              "image": "/news/2026-12-20/ec58ed4a7e.webp"
+            },
+            {
+              "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+              "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+              "source": "TechCrunch",
+              "time": "8 ч назад",
+              "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+              "image": "/news/2026-12-20/a064e79973.webp"
+            },
+            {
+              "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+              "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+              "source": "TechCrunch",
+              "time": "29 ч назад",
+              "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+              "image": "/news/2026-12-20/2cdcfbd5f1.webp"
+            },
+            {
+              "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+              "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+              "source": "TechCrunch",
+              "time": "30 ч назад",
+              "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+              "image": "/news/2026-12-20/0c9d9d2aa4.webp"
+            }
+          ]
+        },
+        {
+          "id": "crypto",
+          "kicker": "Криптовалюты",
+          "items": [
+            {
+              "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+              "summary": "Canton holders aren't protected yet: in order to take advantage of the new signatures, they have to move their asssets to a compatible wallet.",
+              "source": "The Block",
+              "time": "5 ч назад",
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+              "image": "/news/2026-12-20/ccd3bcf86a.jpg"
+            },
+            {
+              "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+              "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
+              "source": "The Block",
+              "time": "6 ч назад",
+              "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+              "image": "/news/2026-12-20/9c8295f1c3.jpg"
+            },
+            {
+              "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+              "summary": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
+              "source": "The Block",
+              "time": "10 ч назад",
+              "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+              "image": "/news/2026-12-20/c5122c5d5b.jpg"
+            },
+            {
+              "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+              "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
+              "source": "The Block",
+              "time": "23 ч назад",
+              "url": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+              "image": "/news/2026-12-20/de289ad765.jpg"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "Police officers injured as Israel anti-government protests turn violent",
+              "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+              "source": "BBC",
+              "time": "4 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-20/e50a62df78.jpg"
+            },
+            {
+              "title": "Serbia seeks international help to investigate factory explosion",
+              "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+              "source": "BBC",
+              "time": "2 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+              "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+              "source": "BBC",
+              "time": "9 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-20/bf895e4f04.jpg"
+            },
+            {
+              "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+              "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+              "source": "BBC",
+              "time": "11 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-20/19d5fb45d9.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$46 407"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 544.91"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.31"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch",
+        "The Block"
+      ]
+    },
+    {
       "date": "2026-12-19",
       "generatedAt": "2026-12-19T08:11:16+04:00",
       "title": "Сводка дня",
