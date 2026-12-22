@@ -1,6 +1,168 @@
 {
   "issues": [
     {
+      "date": "2026-12-22",
+      "generatedAt": "2026-12-22T08:00:37+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$45 765",
+          "change": "+0.45%",
+          "dir": "up"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 506.15",
+          "change": "+0.15%",
+          "dir": "up"
+        },
+        {
+          "label": "SOL",
+          "value": "$58.07",
+          "change": "−1.50%",
+          "dir": "down"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "Глава Microsoft раскритиковал ИИ-лаборатории за киберкризис",
+              "summary": "Глава Microsoft Сатья Наделла раскритиковал лаборатории ИИ за создание кризиса в кибербезопасности. В эссе в личном блоге он обвинил их не только в создании такой ситуации, но и в заработке на кризисах собственного создания. Наделла выступил с этим заявлением в воскресенье.",
+              "source": "TechCrunch",
+              "time": "6 часов назад",
+              "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+              "image": "/news/2026-12-22/70e02b673f.webp"
+            },
+            {
+              "title": "OpenAI ослабила ограничения для специалистов по кибербезопасности",
+              "summary": "На фоне жалоб корпоративных клиентов OpenAI выпустила новую модель для кибербезопасности, которая должна помочь защитникам быстрее закрывать уязвимости в системах.",
+              "source": "TechCrunch",
+              "time": "6 часов назад",
+              "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+              "image": "/news/2026-12-22/3dba398731.webp"
+            },
+            {
+              "title": "Google объяснила удаление блога об ИИ-поиске «редакционной ошибкой»",
+              "summary": "В Google заявили, что удалённый пост Google Cloud был сформулирован слишком широко и не отражал официальную позицию команды Search. Компания назвала это «редакционной ошибкой».",
+              "source": "TechCrunch",
+              "time": "8 часов назад",
+              "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+              "image": "/news/2026-12-22/b0e7b232a2.webp"
+            },
+            {
+              "title": "Anthropic выпустила новые модели Sonnet и Opus",
+              "summary": "Anthropic выпустила новые модели Sonnet и Opus с улучшенными навыками работы с 3D. Цены на обе модели останутся прежними.",
+              "source": "TechCrunch",
+              "time": "9 часов назад",
+              "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+              "image": "/news/2026-12-22/03f0f5320e.webp"
+            }
+          ]
+        },
+        {
+          "id": "crypto",
+          "kicker": "Криптовалюты",
+          "items": [
+            {
+              "title": "Минюст США закрыл 48 сайтов по делу о крипто-пирамиде",
+              "summary": "Минюст США сообщил, что его группа Scam Center Strike Force закрыла 48 сайтов, которые, по данным ведомства, использовались для атак на американцев. Речь идёт о предполагаемой криптовалютной схеме в стиле Понци.",
+              "source": "The Block",
+              "time": "6 часов назад",
+              "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
+              "image": "/news/2026-12-22/d9f54efee7.jpg"
+            },
+            {
+              "title": "Палата представителей одобрила запрет ставок на войну и смерть",
+              "summary": "Палата представителей США приняла законопроект, запрещающий ставки на рынках предсказаний на войну и смерть, и направила его на стол Дональду Трампу. CFTC в течение года заявляла об «исключительной юрисдикции» над рынками предсказаний, но некоторые штаты с этим не согласны.",
+              "source": "The Block",
+              "time": "7 часов назад",
+              "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425",
+              "image": "/news/2026-12-22/0f5abd261e.jpg"
+            },
+            {
+              "title": "Strategy увеличила биткоин-казначейство до 855 000 BTC",
+              "summary": "Strategy купила 1500 BTC за $68,3 млн по средней цене $45 551 на прошлой неделе. Биткоин-запасы компании выросли до 855 000 BTC, а Strive добавила ещё 40 BTC.",
+              "source": "The Block",
+              "time": "12 часов назад",
+              "url": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
+              "image": "/news/2026-12-22/3663a1923b.jpg"
+            },
+            {
+              "title": "Гонконг требует от криптоброкеров усилить безопасность",
+              "summary": "Гонконг ужесточает меры безопасности при выводе криптовалют после серии взломов криптоброкеров. Брокерам предписано усилить защиту или приостановить вывод средств.",
+              "source": "The Block",
+              "time": "11 часов назад",
+              "url": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
+              "image": "/news/2026-12-22/3d1e5653d6.jpg"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Конгресс США ограничил экспорт ИИ-чипов",
+              "summary": "Конгресс США принял ограничения на экспорт ИИ-чипов на фоне скандала с Nvidia. Законодатели в последние недели всё чаще выражали беспокойство сохранением технологического преимущества США над Китаем.",
+              "source": "BBC",
+              "time": "2 часа назад",
+              "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-22/1ee2b4c97a.jpg"
+            },
+            {
+              "title": "Израильские удары в Газе убили семь человек",
+              "summary": "По данным медицинских властей, израильские удары в Газе убили семь человек. Армия Израиля заявила, что наносила удары по бойцам ХАМАС; один из ударов убил ребёнка, укрывавшегося в закрытом здании ООН.",
+              "source": "BBC",
+              "time": "5 часов назад",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-22/7f0886fbf0.jpg"
+            },
+            {
+              "title": "Удары по Крымскому мосту остановили железнодорожное движение",
+              "summary": "Украина сообщила, что удары по Крымскому мосту остановили железнодорожное движение. Движение по мосту приостановлено, пока официальные лица осматривают конструкцию на повреждения.",
+              "source": "BBC",
+              "time": "18 часов назад",
+              "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-22/daffa6237b.jpg"
+            },
+            {
+              "title": "Умер Фрэнки Валли",
+              "summary": "Американский певец Фрэнки Валли умер в возрасте 92 лет. Он стал известен в 1960–1970-х; среди его хитов — Oh What a Night и Can't Take My Eyes Off You.",
+              "source": "BBC",
+              "time": "15 часов назад",
+              "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-22/d8d1836130.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$45 765"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 506.15"
+        },
+        {
+          "label": "SOL",
+          "value": "$58.07"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch",
+        "The Block"
+      ]
+    },
+    {
       "date": "2026-12-20",
       "generatedAt": "2026-12-20T08:19:10+04:00",
       "title": "Сводка дня",
