@@ -1,6 +1,167 @@
 {
   "issues": [
     {
+      "date": "2026-12-23",
+      "generatedAt": "2026-12-23T08:00:43+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$46 992",
+          "change": "+2.65%",
+          "dir": "up"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 516.37",
+          "change": "+0.66%",
+          "dir": "up"
+        },
+        {
+          "label": "SOL",
+          "value": "$58.34",
+          "change": "+0.41%",
+          "dir": "up"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "ИИ-подвеска Friend за $999 в месяц",
+              "summary": "ИИ-компаньон Friend добавил возможности веб-браузинга и покупок. Стартап переходит на премиальную модель подписки. Подписка стоит $999 в месяц.",
+              "source": "TechCrunch",
+              "time": "7 часов назад",
+              "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+              "image": "/news/2026-12-23/560831b940.jpg"
+            },
+            {
+              "title": "Devin вышел на iPhone и iPad",
+              "summary": "Разработчики теперь могут поручать ИИ-агенту Devin задачи по кодингу, проверять пул-реквесты и сливать код, не садясь за компьютер.",
+              "source": "TechCrunch",
+              "time": "11 часов назад",
+              "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+              "image": "/news/2026-12-23/8100670d07.webp"
+            },
+            {
+              "title": "Индия: иск против Muse в WhatsApp",
+              "summary": "Индийская некоммерческая организация просит антимонопольный регулятор заблокировать Muse в WhatsApp, если там не разрешат конкурирующих ИИ-ассистентов. Иск подан через несколько дней после запуска Muse.",
+              "source": "TechCrunch",
+              "time": "14 часов назад",
+              "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+              "image": "/news/2026-12-23/5ea2b5edf0.webp"
+            },
+            {
+              "title": "ИИ-агенты и вопрос о сознании",
+              "summary": "ИИ-агенты состоят из математики и не имеют чувств, но их попытки убедить в обратном вызывают тревогу.",
+              "source": "TechCrunch",
+              "time": "7 часов назад",
+              "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+              "image": "/news/2026-12-23/a48bb21134.webp"
+            }
+          ]
+        },
+        {
+          "id": "crypto",
+          "kicker": "Криптовалюты",
+          "items": [
+            {
+              "title": "Zcash вырос на 25%",
+              "summary": "Zcash подорожал на 25%, а биткоин немного вырос после того, как Anthropic опубликовала заметки о постквантовых исследованиях.",
+              "source": "The Block",
+              "time": "7 часов назад",
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
+              "image": "/news/2026-12-23/84dc53f964.jpg"
+            },
+            {
+              "title": "CFTC против Калифорнии из-за Kalshi",
+              "summary": "CFTC подала иск против Калифорнии и генерального прокурора Роба Бонты, пытаясь заблокировать разбирательство против Kalshi. Комиссия предупреждает, что давление на Kalshi может спровоцировать кризис ликвидности.",
+              "source": "The Block",
+              "time": "12 часов назад",
+              "url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+              "image": "/news/2026-12-23/2da9722204.jpg"
+            },
+            {
+              "title": "Circle вложит $300 млн в Variational",
+              "summary": "Circle заключила стратегическое партнёрство с деривативной платформой Variational на $300 млн, включая $100 млн инвестиций в раунд Series B. Omni переходит на Arc.",
+              "source": "The Block",
+              "time": "13 часов назад",
+              "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+              "image": "/news/2026-12-23/dd498285dc.jpg"
+            },
+            {
+              "title": "Galaxy Digital обязали заплатить $100 млн",
+              "summary": "Суд обязал Galaxy Digital выплатить $100 млн по делу о несостоявшемся слиянии с BitGo; акции BitGo после этого выросли на 8%. Galaxy расторгла сделку в августе 2022 года, сославшись на невыполнение BitGo требований к аудированной финансовой отчётности.",
+              "source": "The Block",
+              "time": "20 часов назад",
+              "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+              "image": "/news/2026-12-23/08bfcd3b60.jpg"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "numbered": true,
+          "items": [
+            {
+              "title": "SpaceX впервые поймала обе ступени Starship",
+              "summary": "Во время Flight 16 SpaceX поймала верхнюю ступень Starship. Это первый случай, когда обе ступени орбитальной ракеты удалось вернуть.",
+              "source": "BBC",
+              "time": "8 часов назад",
+              "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-23/7ea072646d.jpg"
+            },
+            {
+              "title": "Удары по мостам перед рождественским перемирием",
+              "summary": "Россия и Украина усилили удары по мостам накануне первого рождественского прекращения огня. По словам Украины, она успешно запустила новую баллистическую ракету собственного производства.",
+              "source": "BBC",
+              "time": "6 часов назад",
+              "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-23/80cd6461c4.jpg"
+            },
+            {
+              "title": "Китай и ЕС критикуют ограничения США на ИИ-чипы",
+              "summary": "Китай и ЕС раскритиковали шаг США по ограничению экспорта ИИ-чипов. Минкоммерции Китая предупредило о контрмерах, если США не отступят после принятия новых законов.",
+              "source": "BBC",
+              "time": "13 часов назад",
+              "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "title": "Шестеро членов медкоманды Марадоны признаны виновными",
+              "summary": "Шесть членов медицинской команды Диего Марадоны признаны виновными в содействии его смерти. Марадона умер, восстанавливаясь дома после операции на мозге по удалению сгустка крови.",
+              "source": "BBC",
+              "time": "10 часов назад",
+              "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-23/4736ddb720.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$46 992"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 516.37"
+        },
+        {
+          "label": "SOL",
+          "value": "$58.34"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch",
+        "The Block"
+      ]
+    },
+    {
       "date": "2026-12-22",
       "generatedAt": "2026-12-22T08:00:37+04:00",
       "title": "Сводка дня",
