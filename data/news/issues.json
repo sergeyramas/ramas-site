@@ -1,6 +1,167 @@
 {
   "issues": [
     {
+      "date": "2026-12-24",
+      "generatedAt": "2026-12-24T08:00:51+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$47 127",
+          "change": "+0.30%",
+          "dir": "up"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 528.40",
+          "change": "+0.82%",
+          "dir": "up"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.05",
+          "change": "+1.24%",
+          "dir": "up"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "Сэм Альтман предложил создать федеральное агентство по безопасности ИИ",
+              "summary": "Сэм Альтман предложил создать новое федеральное агентство. По его словам, безопасность ИИ требует внимания федерального правительства. В посте на X Альтман написал, что модели уже умнее людей в некоторых важных аспектах.",
+              "source": "TechCrunch",
+              "time": "6 часов назад",
+              "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+              "image": "/news/2026-12-24/afb5de3acf.webp"
+            },
+            {
+              "title": "В Anthropic ИИ-агенты ведут работу, люди пытаются догнать",
+              "summary": "По словам сотрудников и двух отчетов независимых исследователей, Anthropic — первая публичная ИИ-компания — управляется десятками тысяч агентов, а люди пытаются за ними успевать.",
+              "source": "TechCrunch",
+              "time": "9 часов назад",
+              "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+              "image": "/news/2026-12-24/cd2da7871e.webp"
+            },
+            {
+              "title": "Palo Alto Networks покупает Terra Security для защиты от ИИ-угроз",
+              "summary": "Palo Alto Networks заявила, что покупка Terra Security поможет организациям закрывать уязвимости до того, как их смогут использовать ИИ-атакующие.",
+              "source": "TechCrunch",
+              "time": "10 часов назад",
+              "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+              "image": "/news/2026-12-24/f5c85fb931.webp"
+            },
+            {
+              "title": "Cloudflare сообщила о росте обращений из-за атак на 3000%",
+              "summary": "Cloudflare сообщила о росте числа обращений для реагирования на кибератаки в декабре на 3000%. По данным компании, ИИ-инструменты позволяют атакующим, включая национальные государства, ускорять кампании и использовать незамеченные уязвимости.",
+              "source": "TechCrunch",
+              "time": "11 часов назад",
+              "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+              "image": "/news/2026-12-24/c5dd11cfe3.webp"
+            }
+          ]
+        },
+        {
+          "id": "crypto",
+          "kicker": "Криптовалюты",
+          "items": [
+            {
+              "title": "Приток криптовалют к санкционным структурам упал на 32%",
+              "summary": "По данным TRM Labs, в 2026 году приток криптовалют к подсанкционным структурам снизился на 32% — почти до 60 млрд долларов. В компании также отмечают рекордный уровень санкционного давления и пересечение нелегальных финансовых сетей.",
+              "source": "The Block",
+              "time": "7 часов назад",
+              "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+              "image": "/news/2026-12-24/1bd3f82b0f.jpg"
+            },
+            {
+              "title": "SEC и CFTC столкнулись с политическим давлением",
+              "summary": "Федеральные агентства, регулирующие цифровые активы и рынки прогнозов, могут оказаться под давлением в 2027 году. The Block пишет о растущих политических препятствиях для SEC и CFTC.",
+              "source": "The Block",
+              "time": "8 часов назад",
+              "url": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+              "image": "/news/2026-12-24/2530888ac5.jpg"
+            },
+            {
+              "title": "Ethereum Foundation проверила ИИ на сетевых апгрейдах",
+              "summary": "Ethereum Foundation протестировала 17 ИИ-моделей на пяти основных клиентах Ethereum, чтобы оценить их способность реализовывать новые апгрейды.",
+              "source": "The Block",
+              "time": "13 часов назад",
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+              "image": "/news/2026-12-24/d85435d8cb.jpg"
+            },
+            {
+              "title": "Американские законодатели надавили на криптокомпании из-за квантовых угроз",
+              "summary": "Лидеры Палаты представителей США предупредили о повышенных рисках для финансовых институтов на фоне ускоренного развития ИИ. Они призвали финансовые и криптокомпании проверить готовность к квантовым угрозам.",
+              "source": "The Block",
+              "time": "20 часов назад",
+              "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
+              "image": "/news/2026-12-24/69e8dc48cb.jpg"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Удары по Украине убили не менее 14 человек перед перемирием",
+              "summary": "В результате ударов по Украине погибли как минимум 14 человек на фоне приближения рождественского перемирия. Среди погибших — мать и две ее дочери в Запорожье, а продолжительная атака на Киев оставила тысячи людей без электричества.",
+              "source": "BBC",
+              "time": "9 часов назад",
+              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-24/af5ddbcad4.jpg"
+            },
+            {
+              "title": "США и Китай продлили торговое перемирие на полгода",
+              "summary": "США и Китай договорились продлить торговое перемирие на шесть месяцев. Решение принято на фоне обсуждения Трампом более жестких ограничений на чипы, которые раскритиковал Пекин.",
+              "source": "BBC",
+              "time": "3 часа назад",
+              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-24/46d73c7ec3.jpg"
+            },
+            {
+              "title": "SpaceX ограничила Starlink в Украине из-за дронов",
+              "summary": "SpaceX заявила, что ограничила работу Starlink в Украине из-за «обширной» несанкционированной активности дронов. Компания обосновала решение заявлением об использовании Starlink для дронов.",
+              "source": "BBC",
+              "time": "4 часа назад",
+              "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-24/c585becafe.jpg"
+            },
+            {
+              "title": "Сильная непогода накрыла США в день пиковых перевозок",
+              "summary": "В центральной части США действуют предупреждения о метелях, а на юге сохраняется угроза внезапных паводков и торнадо. Непогода пришлась на самый загруженный день перевозок перед Рождеством.",
+              "source": "BBC",
+              "time": "2 часа назад",
+              "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$47 127"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 528.40"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.05"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch",
+        "The Block"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "generatedAt": "2026-12-23T08:00:43+04:00",
       "title": "Сводка дня",
