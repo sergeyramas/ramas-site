@@ -1,6 +1,166 @@
 {
   "issues": [
     {
+      "date": "2026-12-25",
+      "generatedAt": "2026-12-25T08:07:29+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$49 360",
+          "change": "+4.79%",
+          "dir": "up"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 566.07",
+          "change": "+2.51%",
+          "dir": "up"
+        },
+        {
+          "label": "SOL",
+          "value": "$61.47",
+          "change": "+4.16%",
+          "dir": "up"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+              "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+              "source": "TechCrunch",
+              "time": "5 ч назад",
+              "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+              "image": "/news/2026-12-25/c556a47a1d.jpg"
+            },
+            {
+              "title": "Why tech made us feel insane this year",
+              "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+              "source": "TechCrunch",
+              "time": "12 ч назад",
+              "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+              "image": "/news/2026-12-25/221d5fba85.webp"
+            },
+            {
+              "title": "Popular to-do app Things now works with ChatGPT and Claude",
+              "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+              "source": "TechCrunch",
+              "time": "13 ч назад",
+              "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+              "image": "/news/2026-12-25/ff1d0d2ea5.webp"
+            },
+            {
+              "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+              "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+              "source": "TechCrunch",
+              "time": "30 ч назад",
+              "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+              "image": "/news/2026-12-25/afb5de3acf.webp"
+            }
+          ]
+        },
+        {
+          "id": "crypto",
+          "kicker": "Криптовалюты",
+          "items": [
+            {
+              "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+              "summary": "Singapore and Hong Kong led Asia's efforts to tokenize real-world assets and build out supporting infrastructure.",
+              "source": "The Block",
+              "time": "2 ч назад",
+              "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+              "image": "/news/2026-12-25/21bb99e036.jpg"
+            },
+            {
+              "title": "The year in data: 5 charts that show how crypto changed in 2026",
+              "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
+              "source": "The Block",
+              "time": "8 ч назад",
+              "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+              "image": "/news/2026-12-25/1ce50044b2.jpg"
+            },
+            {
+              "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+              "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+              "source": "The Block",
+              "time": "11 ч назад",
+              "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+              "image": "/news/2026-12-25/f804221565.jpg"
+            },
+            {
+              "title": "One Token Is a Third of Tokenized Commodities",
+              "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and…",
+              "source": "The Block",
+              "time": "11 ч назад",
+              "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+              "image": "/news/2026-12-25/fa0cb48570.jpg"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+              "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+              "source": "BBC",
+              "time": "1 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-25/e83c159901.jpg"
+            },
+            {
+              "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+              "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+              "source": "BBC",
+              "time": "7 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-25/ce86bfbe42.jpg"
+            },
+            {
+              "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+              "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+              "source": "BBC",
+              "time": "3 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+              "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+              "source": "BBC",
+              "time": "13 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-25/931b582cb4.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$49 360"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 566.07"
+        },
+        {
+          "label": "SOL",
+          "value": "$61.47"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch",
+        "The Block"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "generatedAt": "2026-12-24T08:00:51+04:00",
       "title": "Сводка дня",
