@@ -1,6 +1,159 @@
 {
   "issues": [
     {
+      "date": "2026-12-27",
+      "generatedAt": "2026-12-27T08:08:18+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$49 358",
+          "change": "+1.10%",
+          "dir": "up"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 580.09",
+          "change": "+1.42%",
+          "dir": "up"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.91",
+          "change": "+0.36%",
+          "dir": "up"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+              "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+              "source": "TechCrunch",
+              "time": "7 ч назад",
+              "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+              "image": "/news/2026-12-27/1088c21ad7.webp"
+            },
+            {
+              "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+              "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+              "source": "TechCrunch",
+              "time": "10 ч назад",
+              "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+              "image": "/news/2026-12-27/a2c63a5590.webp"
+            },
+            {
+              "title": "2026 was the year AI pace-quitting became a thing",
+              "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+              "source": "TechCrunch",
+              "time": "29 ч назад",
+              "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+              "image": "/news/2026-12-27/a812088295.webp"
+            }
+          ]
+        },
+        {
+          "id": "crypto",
+          "kicker": "Криптовалюты",
+          "items": [
+            {
+              "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+              "summary": "Democratic Sen. Richard Blumenthal, incoming chair of an investigatory Senate committee, called the donation a \"PR stunt\" on X.",
+              "source": "The Block",
+              "time": "7 ч назад",
+              "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+              "image": "/news/2026-12-27/58b0bc072e.jpg"
+            },
+            {
+              "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+              "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
+              "source": "The Block",
+              "time": "9 ч назад",
+              "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+              "image": "/news/2026-12-27/a5a638c276.jpg"
+            },
+            {
+              "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+              "summary": "The withdrawals from Coinbase exhibited a peculiar pattern and may have been rehearsed days prior to the Christmas Day theft.",
+              "source": "The Block",
+              "time": "10 ч назад",
+              "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+              "image": "/news/2026-12-27/41a75fb43d.jpg"
+            },
+            {
+              "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+              "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+              "source": "Cointelegraph",
+              "time": "10 ч назад",
+              "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "image": "/news/2026-12-27/fac48696a8.jpg"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+              "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+              "source": "BBC",
+              "time": "3 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-27/9f92ca6717.jpg"
+            },
+            {
+              "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+              "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+              "source": "BBC",
+              "time": "3 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-27/f163061b81.jpg"
+            },
+            {
+              "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+              "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+              "source": "BBC",
+              "time": "15 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-27/c89fbb4aa1.jpg"
+            },
+            {
+              "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+              "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+              "source": "BBC",
+              "time": "11 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$49 358"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 580.09"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.91"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "Cointelegraph",
+        "TechCrunch",
+        "The Block"
+      ]
+    },
+    {
       "date": "2026-12-25",
       "generatedAt": "2026-12-25T08:07:29+04:00",
       "title": "Сводка дня",
