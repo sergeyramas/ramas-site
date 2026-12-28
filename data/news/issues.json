@@ -1,6 +1,168 @@
 {
   "issues": [
     {
+      "date": "2026-12-28",
+      "generatedAt": "2026-12-28T08:13:37+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$48 437",
+          "change": "−1.80%",
+          "dir": "down"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 559.96",
+          "change": "−1.27%",
+          "dir": "down"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.24",
+          "change": "−1.18%",
+          "dir": "down"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "Трамп предупредил республиканцев о риске «третьей мировой» из-за законопроекта о чипах",
+              "summary": "Сообщение, отправленное от имени президента Дональда Трампа, предупредило республиканцев в Конгрессе, что новые экспортные ограничения на чипы «могли бы буквально закончиться третьей мировой войной». Об этом сообщает TechCrunch.",
+              "source": "TechCrunch",
+              "time": "6 часов назад",
+              "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+              "image": "/news/2026-12-28/9c96e181c4.webp"
+            },
+            {
+              "title": "Google вводит ограничения, чтобы Gemini не ослабляла криптографию",
+              "summary": "TechCrunch отмечает, что решение ограничивать возможности ИИ-моделей ради безопасности даётся технологическим компаниям нелегко.",
+              "source": "TechCrunch",
+              "time": "9 часов назад",
+              "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+              "image": "/news/2026-12-28/8e170930ce.webp"
+            },
+            {
+              "title": "Азиатско-Тихоокеанский регион завершает 2026 год на повышенной кибертревоге",
+              "summary": "Подозреваемая атака с использованием ИИ задела платёжный сектор Китая, а серия утечек данных поставила под угрозу личные данные миллионов людей в регионе.",
+              "source": "TechCrunch",
+              "time": "11 часов назад",
+              "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+              "image": "/news/2026-12-28/27efa4f483.webp"
+            },
+            {
+              "title": "Трамп отказался подписывать законопроект с жёсткими лимитами на экспорт ИИ-чипов",
+              "summary": "По словам Трампа, документ навредит отношениям США с Китаем, но он всё равно позволит ему пройти без своей подписи.",
+              "source": "BBC",
+              "time": "5 часов назад",
+              "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-28/5fb0a309ed.jpg"
+            }
+          ]
+        },
+        {
+          "id": "crypto",
+          "kicker": "Криптовалюты",
+          "items": [
+            {
+              "title": "Израильскому офицеру предъявили обвинение из-за ставок на Polymarket",
+              "summary": "Ставки на удар по Йемену были сделаны за 23 минуты до публичного предупреждения; израильские СМИ, освещавшие обвинение, об этом, похоже, не сообщали.",
+              "source": "The Block",
+              "time": "2 часа назад",
+              "url": "https://www.theblock.co/news/regulation/2026-12-27-israeli-officer-polymarket-bets-457888",
+              "image": "/news/2026-12-28/ee42f6a67b.jpg"
+            },
+            {
+              "title": "Сложность майнинга биткоина упала на 5,9% — 2026 год стал первым годом снижения",
+              "summary": "Ранее в этом месяце доходы майнеров достигли исторического минимума по оценке хэшпрайса от Luxor: всё больше майнеров переключается на ИИ.",
+              "source": "The Block",
+              "time": "7 часов назад",
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+              "image": "/news/2026-12-28/d5eed9736c.jpg"
+            },
+            {
+              "title": "Биткоин-ETF привлекли $282 млн в рождественский отскок, лидер — фонд Zcash",
+              "summary": "Биткоин- и эфириум-ETF показали умеренные притоки, но Zcash-ETF от Grayscale обошёл все криптофонды за торговую неделю.",
+              "source": "The Block",
+              "time": "9 часов назад",
+              "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+              "image": "/news/2026-12-28/7d6759f269.jpg"
+            },
+            {
+              "title": "Биткоин сполз до $48,5 тыс.: рождественское ралли снова выдохлось",
+              "summary": "За последние 10 лет биткоин падал между Рождеством и Новым годом в семи случаях.",
+              "source": "Cointelegraph",
+              "time": "час назад",
+              "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "image": "/news/2026-12-28/29fa278b60.jpg"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "numbered": true,
+          "items": [
+            {
+              "title": "Сингапур первым в мире предъявил обвинение Megaspeed в скандале с чипами Nvidia",
+              "summary": "Компанию заподозрили в контрабанде чипов; также фигурирует роман бывшего топ-менеджера с Дженсеном Хуангом.",
+              "source": "BBC",
+              "time": "только что",
+              "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-28/176ea3f756.jpg"
+            },
+            {
+              "title": "Зеленский заявил об ударе по России только украинскими ракетами",
+              "summary": "По словам украинского лидера, страна выполнила цель — поставить собственные баллистические ракеты на боевое дежурство до конца года.",
+              "source": "BBC",
+              "time": "5 часов назад",
+              "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "title": "Студенческое движение Сербии объявило о победе на президентских выборах",
+              "summary": "Кандидат от «Студенческого списка» Радомир Саичич набрал 83,7% голосов по предварительным данным социологов CRTA.",
+              "source": "BBC",
+              "time": "час назад",
+              "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-28/1829b34c45.jpg"
+            },
+            {
+              "title": "В Камеруне после давки на концерте Tiakola погиб 21 человек, организаторов задержали",
+              "summary": "По словам министра правительства, на стадион Нгоа-Экелле пришло гораздо больше зрителей, чем он мог вместить.",
+              "source": "BBC",
+              "time": "3 часа назад",
+              "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-28/0acab085b3.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$48 437"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 559.96"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.24"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "Cointelegraph",
+        "TechCrunch",
+        "The Block"
+      ]
+    },
+    {
       "date": "2026-12-27",
       "generatedAt": "2026-12-27T08:08:18+04:00",
       "title": "Сводка дня",
