@@ -1,6 +1,165 @@
 {
   "issues": [
     {
+      "date": "2026-12-29",
+      "generatedAt": "2026-12-29T08:56:47+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$49 192",
+          "change": "+1.81%",
+          "dir": "up"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 581.58",
+          "change": "+1.62%",
+          "dir": "up"
+        },
+        {
+          "label": "SOL",
+          "value": "$60.21",
+          "change": "+1.77%",
+          "dir": "up"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+              "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+              "source": "TechCrunch",
+              "time": "5 ч назад",
+              "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+              "image": "/news/2026-12-29/a5afb46d36.webp"
+            },
+            {
+              "title": "Can a word-guessing game keep AI under control?",
+              "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+              "source": "TechCrunch",
+              "time": "7 ч назад",
+              "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+              "image": "/news/2026-12-29/89a3a6fec9.webp"
+            },
+            {
+              "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+              "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+              "source": "TechCrunch",
+              "time": "7 ч назад",
+              "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+              "image": "/news/2026-12-29/c7432ebaf2.webp"
+            },
+            {
+              "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+              "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+              "source": "TechCrunch",
+              "time": "30 ч назад",
+              "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+              "image": "/news/2026-12-29/9c96e181c4.webp"
+            }
+          ]
+        },
+        {
+          "id": "crypto",
+          "kicker": "Криптовалюты",
+          "items": [
+            {
+              "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+              "summary": "Vietnam has licensed its first cryptocurrency exchange, approving Sacom Crypto Asset Exchange (SCEX), the company announced Monday.",
+              "source": "The Block",
+              "time": "9 ч назад",
+              "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+              "image": "/news/2026-12-29/7da8ce1baf.jpg"
+            },
+            {
+              "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
+              "summary": "Strategy and Strive take different approaches to deploying capital as both sell more common stock.",
+              "source": "The Block",
+              "time": "12 ч назад",
+              "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+              "image": "/news/2026-12-29/151aa34b8b.jpg"
+            },
+            {
+              "title": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+              "summary": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
+              "source": "The Block",
+              "time": "18 ч назад",
+              "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
+              "image": "/news/2026-12-29/71f0b0f194.jpg"
+            },
+            {
+              "title": "Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
+              "summary": "Nomura reportedly plans to continue its cryptocurrency business through collaboration with Marex after the sale of Laser Digital.",
+              "source": "The Block",
+              "time": "18 ч назад",
+              "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+              "image": "/news/2026-12-29/604b1cf74f.jpg"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+              "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+              "source": "BBC",
+              "time": "4 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+              "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+              "source": "BBC",
+              "time": "20 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-29/5fb0a309ed.jpg"
+            },
+            {
+              "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+              "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+              "source": "BBC",
+              "time": "24 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-29/176ea3f756.jpg"
+            },
+            {
+              "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+              "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+              "source": "BBC",
+              "time": "29 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$49 192"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 581.58"
+        },
+        {
+          "label": "SOL",
+          "value": "$60.21"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch",
+        "The Block"
+      ]
+    },
+    {
       "date": "2026-12-28",
       "generatedAt": "2026-12-28T08:13:37+04:00",
       "title": "Сводка дня",
