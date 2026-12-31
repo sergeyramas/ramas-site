@@ -1,6 +1,158 @@
 {
   "issues": [
     {
+      "date": "2026-12-31",
+      "generatedAt": "2026-12-31T08:06:57+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$51 194",
+          "change": "+7.27%",
+          "dir": "up"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 645.42",
+          "change": "+7.17%",
+          "dir": "up"
+        },
+        {
+          "label": "SOL",
+          "value": "$61.26",
+          "change": "+4.01%",
+          "dir": "up"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "How to get the AI pop-ups in your Google Docs to go away",
+              "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+              "source": "TechCrunch",
+              "time": "13 ч назад",
+              "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+              "image": "/news/2026-12-31/d790ec403d.webp"
+            },
+            {
+              "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+              "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+              "source": "TechCrunch",
+              "time": "28 ч назад",
+              "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+              "image": "/news/2026-12-31/fe00794231.webp"
+            },
+            {
+              "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+              "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+              "source": "TechCrunch",
+              "time": "29 ч назад",
+              "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+              "image": "/news/2026-12-31/64ebc72ed8.webp"
+            }
+          ]
+        },
+        {
+          "id": "crypto",
+          "kicker": "Криптовалюты",
+          "items": [
+            {
+              "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+              "summary": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
+              "source": "The Block",
+              "time": "6 ч назад",
+              "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+              "image": "/news/2026-12-31/70b667d881.jpg"
+            },
+            {
+              "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+              "summary": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
+              "source": "The Block",
+              "time": "6 ч назад",
+              "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+              "image": "/news/2026-12-31/6917134645.jpg"
+            },
+            {
+              "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+              "summary": "One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in this Congress.",
+              "source": "The Block",
+              "time": "9 ч назад",
+              "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+              "image": "/news/2026-12-31/fb132b7dec.jpg"
+            },
+            {
+              "title": "The Trillion-Dollar Haircut",
+              "summary": "The Trillion-Dollar Haircut Total crypto market cap stands at $1.8 trillion, down 58% from its 2025 peak of $4.3 trillion. Bitcoin fell below $41K in early December 2026, its lowest since January 2024, while its market cap briefly dropped under $1T, also a…",
+              "source": "The Block",
+              "time": "10 ч назад",
+              "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+              "image": "/news/2026-12-31/1967b9e174.jpg"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+              "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+              "source": "BBC",
+              "time": "7 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-31/201de138a4.jpg"
+            },
+            {
+              "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+              "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+              "source": "BBC",
+              "time": "12 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-31/29f7d0f631.jpg"
+            },
+            {
+              "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+              "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+              "source": "BBC",
+              "time": "9 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2026-12-31/fc088c5936.jpg"
+            },
+            {
+              "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+              "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+              "source": "BBC",
+              "time": "2 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$51 194"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 645.42"
+        },
+        {
+          "label": "SOL",
+          "value": "$61.26"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch",
+        "The Block"
+      ]
+    },
+    {
       "date": "2026-12-29",
       "generatedAt": "2026-12-29T08:56:47+04:00",
       "title": "Сводка дня",
