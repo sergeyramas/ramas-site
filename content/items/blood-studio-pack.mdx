@@ -1,0 +1,50 @@
+---
+title: "Blood Studio Pack — 3D-превиз, слоеный AI-звук и вайб-кодинг"
+slug: "blood-studio-pack"
+kind: solution
+summary: "Новогодний подарок-идея к 2027 году: связка Blood 0.0.28 + Bloodshot 0.1.1 + Bloodsynth 0.21.0 (pre-alpha). 3D-камеры за 1–2 с за $0, редактируемые слои Foley, 5 промптов и чек-лист «Тест кино по блогеру»."
+cover: /blood/celadon.jpg
+preview: /blood/celadon-right-matte.jpg
+externalUrl: "https://github.com/sergeyramas/blood-studio-pack"
+tags: [blood, bloodshot, bloodsynth, ai-video, 3d-previs, sound-design, vibe-coding]
+status: live
+tier: free
+date: 2026-12-31
+featured: false
+related:
+  - /projects/mech-from-code
+  - /solutions/3d-animation-creator
+---
+
+## Что это
+
+**Blood Studio Pack** — новогодний подарок-идея от Сергея Рамаса (31.12.2026) для создателей ИИ-кино, говорящих аватаров и вайб-кодеров. Внутри — живая связка трёх бесплатных **pre-alpha** инструментов:
+
+- **Blood 0.0.28** (Anomaly) — системный язык (скорость близка к Rust), где компилятор ловит ошибки агента на лету; идеален для лёгких утилит и промо-игр вместо Electron и 20 ГБ Unity.
+- **Bloodshot 0.1.1** (Anomaly) — code-first 3D-киностудия на Apple Silicon (`14,3 МБ`, macOS 15+) с JSON-движком `bloodshot project`, мульти-ракурсами `--views "-45,0,45"`, вьюером `view`, `sheet`, `qa`, `track` и `performance`.
+- **Bloodsynth 0.21.0** (Build 43, `LordEmonad/bloodsynth`) — открытый AI-native саунд-дизайн и Foley на Blood: текстовый бриф превращается в **редактируемые слои звука** (113 инструментов Rack, 67 жестов, 1000 патчей Forge, до 512 дорожек 48 kHz, AU/VST3/CLAP).
+
+Подробная витрина с замерами на Mac M5 и живыми рендерами: **[открыть /blood →](/blood)**.
+
+## Установка на Mac (Apple Silicon, macOS 15+)
+
+```bash
+git clone https://github.com/sergeyramas/blood-studio-pack.git
+cd blood-studio-pack && chmod +x install.sh
+./install.sh
+```
+
+При необходимости сразу собрать **Bloodsynth Core** с изолированным `Blood 0.0.23` в `.toolchain/` (не мешает системному `0.0.28`):
+
+```bash
+./install.sh --with-bloodsynth
+```
+
+## Что внутри репозитория
+
+- `README.md` — полный обзор, замеры на Mac M5 (`1,93 с` path-traced 3D, `< 2 с` на 3 ракурса сразу, `0,126 с` 2D motion) и демо-рендеры
+- `PROMPTS.md` — 5 готовых промптов для Claude Code / Antigravity / Codex
+- `WORKFLOW_FOR_AVATARS.md` — встройка в пайплайн говорящих аватаров + B-roll + честная заметка Windows vs Mac
+- `SCENE_CHECKLIST.md` — чек-лист «Тест кино по блогеру» в 6 шагов
+
+[Смотреть полную промо-страницу /blood →](/blood)

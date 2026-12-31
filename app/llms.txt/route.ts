@@ -7,6 +7,7 @@ export function GET() {
     ["Главная", `${SITE_ORIGIN}/`, "Хаб Сергея Рамаса: решения, проекты, идеи."],
     ["Блог", `${SITE_ORIGIN}/blog`, "Статьи об инфраструктуре, SEO и агентных системах."],
     ["Продукты", `${SITE_ORIGIN}/products`, "Свои продукты: «Диктофон» для macOS и «ИИ Польза» — Telegram-бот и mini app для разборов YouTube."],
+    ["Blood Studio Pack", `${SITE_ORIGIN}/blood`, "Новогодний промо-пакет к 2027 году: Blood 0.0.28, Bloodshot 0.1.1 и Bloodsynth 0.21.0 для 3D-превизов, слоеного AI-звука и вайб-кодинга."],
     ["Solutions", `${SITE_ORIGIN}/solutions`, "Упакованные гайды, скиллы и скрипты."],
     ["Projects", `${SITE_ORIGIN}/projects`, "Живые сайты и продукты."],
     ["Ideas", `${SITE_ORIGIN}/ideas`, "Задумки, открытые к обсуждению."],

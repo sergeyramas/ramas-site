@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const fixed: MetadataRoute.Sitemap = [
     { url: `${BASE}/`,          changeFrequency: "weekly",  priority: 1.0, lastModified: now },
     { url: `${BASE}/products`,  changeFrequency: "weekly",  priority: 0.8, lastModified: now },
+    { url: `${BASE}/blood`,     changeFrequency: "weekly",  priority: 0.8, lastModified: now },
     { url: `${BASE}/solutions`, changeFrequency: "weekly",  priority: 0.8, lastModified: now },
     { url: `${BASE}/projects`,  changeFrequency: "weekly",  priority: 0.8, lastModified: now },
     { url: `${BASE}/collections/gap-to-launch`, changeFrequency: "monthly", priority: 0.7, lastModified: now },
