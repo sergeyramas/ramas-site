@@ -12,6 +12,7 @@ export type Lang = "ru" | "en";
 
 const dict: Record<Lang, Record<string, string>> = {
   ru: {
+    "nav.products": "Продукты",
     "nav.solutions": "Решения",
     "nav.projects": "Проекты",
     "nav.gaps": "GAP-анализы",
@@ -54,6 +55,7 @@ const dict: Record<Lang, Record<string, string>> = {
     "lang.toggle.label": "Язык",
   },
   en: {
+    "nav.products": "Products",
     "nav.solutions": "Solutions",
     "nav.projects": "Projects",
     "nav.gaps": "GAP analyses",

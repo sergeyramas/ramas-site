@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="title desc">
+  <title id="title">Диктофон — локальная диктовка и расшифровка для macOS</title>
+  <desc id="desc">Окно приложения Диктофон: запись разговора, две дорожки Вы и Собеседник, текст и история записей.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07101d"/>
+      <stop offset="0.55" stop-color="#0b1d33"/>
+      <stop offset="1" stop-color="#14335b"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.18" cy="0.2" r="0.55">
+      <stop offset="0" stop-color="#4f8cff" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#4f8cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.88" cy="0.82" r="0.55">
+      <stop offset="0" stop-color="#20d6c7" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#20d6c7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12253f"/>
+      <stop offset="1" stop-color="#0b182b"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".035"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7db4ff"/>
+      <stop offset="1" stop-color="#3b6ff5"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="0.5" stop-color="#5b8cff"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#000814" flood-opacity=".55"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity=".035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <rect width="1200" height="760" fill="url(#glow1)"/>
+  <rect width="1200" height="760" fill="url(#glow2)"/>
+  <rect width="1200" height="760" fill="url(#grid)"/>
+
+  <!-- ambient waveform behind -->
+  <g opacity=".35" filter="url(#soft)">
+    <path d="M20 560 C 120 470, 180 650, 280 560 S 440 470, 540 560 S 700 650, 800 560 S 960 470, 1060 560 S 1170 620, 1200 560" fill="none" stroke="url(#wave)" stroke-width="26" stroke-linecap="round"/>
+  </g>
+
+  <!-- main macOS window -->
+  <g filter="url(#shadow)">
+    <rect x="95" y="96" width="1010" height="580" rx="28" fill="url(#panel)" stroke="#ffffff" stroke-opacity=".14"/>
+    <path d="M95 124a28 28 0 0 1 28-28h954a28 28 0 0 1 28 28v44H95z" fill="#ffffff" fill-opacity=".045"/>
+    <circle cx="132" cy="132" r="6.5" fill="#ff5f57"/>
+    <circle cx="154" cy="132" r="6.5" fill="#febc2e"/>
+    <circle cx="176" cy="132" r="6.5" fill="#28c840"/>
+    <image href="diktofon-icon.png" x="102" y="112" width="40" height="40" preserveAspectRatio="xMidYMid meet" style="display:none"/>
+    <text x="208" y="137" font-family="-apple-system,BlinkMacSystemFont,Inter,Arial,sans-serif" font-size="15" font-weight="600" fill="#dce9ff">Диктофон</text>
+    <text x="1035" y="137" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" letter-spacing="1.6" fill="#8fa8c9">ПРАВЫЙ ⌘</text>
+  </g>
+
+  <!-- left: recording card -->
+  <rect x="126" y="178" width="348" height="460" rx="22" fill="url(#card)" stroke="#ffffff" stroke-opacity=".11"/>
+  <circle cx="182" cy="225" r="9" fill="#ff4d5a"/>
+  <circle cx="182" cy="225" r="17" fill="none" stroke="#ff4d5a" stroke-opacity=".35"/>
+  <text x="206" y="231" font-family="-apple-system,BlinkMacSystemFont,Inter,Arial,sans-serif" font-size="14" font-weight="600" fill="#f3f7ff">Идёт запись</text>
+  <text x="444" y="231" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" fill="#a9c4ec">00:42</text>
+
+  <!-- waveform -->
+  <g transform="translate(152 268)" fill="url(#wave)">
+    <rect x="0" y="28" width="8" height="26" rx="4" opacity=".55"/>
+    <rect x="16" y="16" width="8" height="50" rx="4" opacity=".7"/>
+    <rect x="32" y="4" width="8" height="74" rx="4" opacity=".85"/>
+    <rect x="48" y="20" width="8" height="42" rx="4" opacity=".65"/>
+    <rect x="64" y="8" width="8" height="66" rx="4" opacity=".9"/>
+    <rect x="80" y="22" width="8" height="38" rx="4" opacity=".6"/>
+    <rect x="96" y="2" width="8" height="78" rx="4"/>
+    <rect x="112" y="14" width="8" height="54" rx="4" opacity=".8"/>
+    <rect x="128" y="24" width="8" height="34" rx="4" opacity=".58"/>
+    <rect x="144" y="6" width="8" height="70" rx="4" opacity=".92"/>
+    <rect x="160" y="18" width="8" height="46" rx="4" opacity=".66"/>
+    <rect x="176" y="26" width="8" height="30" rx="4" opacity=".54"/>
+    <rect x="192" y="10" width="8" height="62" rx="4" opacity=".86"/>
+    <rect x="208" y="20" width="8" height="42" rx="4" opacity=".62"/>
+    <rect x="224" y="0" width="8" height="82" rx="4"/>
+    <rect x="240" y="16" width="8" height="50" rx="4" opacity=".72"/>
+    <rect x="256" y="26" width="8" height="30" rx="4" opacity=".5"/>
+    <rect x="272" y="12" width="8" height="58" rx="4" opacity=".78"/>
+    <rect x="288" y="30" width="8" height="22" rx="4" opacity=".45"/>
+  </g>
+
+  <!-- live text -->
+  <rect x="152" y="384" width="296" height="104" rx="16" fill="#0b1627" stroke="#6ea0ff" stroke-opacity=".28"/>
+  <text x="170" y="414" font-family="-apple-system,BlinkMacSystemFont,Inter,Arial,sans-serif" font-size="13" fill="#8fb3ea">Диктовка</text>
+  <text x="170" y="443" font-family="-apple-system,BlinkMacSystemFont,Inter,Arial,sans-serif" font-size="17" fill="#f0f6ff">«Привет! Это ИИ-ассистент</text>
+  <text x="170" y="469" font-family="-apple-system,BlinkMacSystemFont,Inter,Arial,sans-serif" font-size="17" fill="#f0f6ff">Сергея на связи…»<tspan fill="#7db4ff">▍</tspan></text>
+
+  <!-- dialogue lanes -->
+  <g transform="translate(152 516)">
+    <circle cx="9" cy="12" r="7" fill="#7db4ff"/>
+    <text x="26" y="17" font-family="-apple-system,BlinkMacSystemFont,Inter,Arial,sans-serif" font-size="13" fill="#c6d8f5">Вы</text>
+    <rect x="62" y="7" width="170" height="10" rx="5" fill="#7db4ff" fill-opacity=".38"/>
+  </g>
+  <g transform="translate(152 552)">
+    <circle cx="9" cy="12" r="7" fill="#2dd4bf"/>
+    <text x="26" y="17" font-family="-apple-system,BlinkMacSystemFont,Inter,Arial,sans-serif" font-size="13" fill="#c6d8f5">Собеседник</text>
+    <rect x="116" y="7" width="130" height="10" rx="5" fill="#2dd4bf" fill-opacity=".36"/>
+  </g>
+  <text x="152" y="610" font-family="-apple-system,BlinkMacSystemFont,Inter,Arial,sans-serif" font-size="12.5" fill="#88a3c7">микрофон + звук Мака · две дорожки</text>
+
+  <!-- right: transcript / history -->
+  <rect x="506" y="178" width="568" height="460" rx="22" fill="url(#card)" stroke="#ffffff" stroke-opacity=".11"/>
+  <text x="540" y="222" font-family="-apple-system,BlinkMacSystemFont,Inter,Arial,sans-serif" font-size="18" font-weight="600" fill="#f4f8ff">Разговор с командой</text>
+  <text x="540" y="246" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" letter-spacing=".8" fill="#8fa8c9">СЕГОДНЯ · 14:32 · 03:18</text>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,Inter,Arial,sans-serif" font-size="15">
+    <rect x="540" y="276" width="70" height="28" rx="14" fill="#7db4ff" fill-opacity=".16"/>
+    <text x="575" y="295" text-anchor="middle" font-size="12.5" font-weight="600" fill="#9dc5ff">Вы</text>
+    <text x="624" y="295" fill="#e6efff">«Сергей, задача по видео готова»</text>
+
+    <rect x="540" y="324" width="126" height="28" rx="14" fill="#2dd4bf" fill-opacity=".14"/>
+    <text x="603" y="343" text-anchor="middle" font-size="12.5" font-weight="600" fill="#75e6dc">Собеседник</text>
+    <text x="680" y="343" fill="#cbd9ee">«Тогда отправляем в монтаж,»</text>
+    <text x="540" y="371" fill="#cbd9ee">«проверь звук и титры»</text>
+  </g>
+
+  <line x1="540" y1="404" x2="1040" y2="404" stroke="#ffffff" stroke-opacity=".09"/>
+
+  <text x="540" y="440" font-family="-apple-system,BlinkMacSystemFont,Inter,Arial,sans-serif" font-size="13" font-weight="600" fill="#a9c4ec">История</text>
+  <g font-family="-apple-system,BlinkMacSystemFont,Inter,Arial,sans-serif" font-size="13.5">
+    <rect x="540" y="458" width="500" height="44" rx="12" fill="#ffffff" fill-opacity=".045"/>
+    <circle cx="562" cy="480" r="6" fill="#4f8cff"/>
+    <text x="580" y="485" fill="#e6efff">Планёрка · вторник</text>
+    <text x="1020" y="485" text-anchor="end" fill="#7f99bb" font-family="ui-monospace,Menlo,monospace" font-size="11">04:12</text>
+    <rect x="540" y="512" width="500" height="44" rx="12" fill="#ffffff" fill-opacity=".03"/>
+    <circle cx="562" cy="534" r="6" fill="#2dd4bf"/>
+    <text x="580" y="539" fill="#dbe8fb">Звонок по проекту</text>
+    <text x="1020" y="539" text-anchor="end" fill="#7f99bb" font-family="ui-monospace,Menlo,monospace" font-size="11">18:40</text>
+    <rect x="540" y="566" width="500" height="44" rx="12" fill="#ffffff" fill-opacity=".03"/>
+    <circle cx="562" cy="588" r="6" fill="#8b5cf6"/>
+    <text x="580" y="593" fill="#dbe8fb">Идея для ролика</text>
+    <text x="1020" y="593" text-anchor="end" fill="#7f99bb" font-family="ui-monospace,Menlo,monospace" font-size="11">01:07</text>
+  </g>
+
+  <!-- chips -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" letter-spacing="1.2">
+    <rect x="126" y="666" width="120" height="32" rx="16" fill="#4f8cff" fill-opacity=".16" stroke="#7db4ff" stroke-opacity=".3"/>
+    <text x="186" y="687" text-anchor="middle" fill="#b9d5ff">ЛОКАЛЬНО</text>
+    <rect x="256" y="666" width="150" height="32" rx="16" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".14"/>
+    <text x="331" y="687" text-anchor="middle" fill="#c4d5ea">БЕЗ ОБЛАКА</text>
+    <rect x="416" y="666" width="174" height="32" rx="16" fill="#2dd4bf" fill-opacity=".12" stroke="#2dd4bf" stroke-opacity=".28"/>
+    <text x="503" y="687" text-anchor="middle" fill="#9defe6">MACOS · МЕНЮ-БАР</text>
+  </g>
+</svg>
