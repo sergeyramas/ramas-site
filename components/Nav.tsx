@@ -14,6 +14,7 @@ export function Nav() {
   const buttonRef = useRef<HTMLButtonElement>(null);
 
   const links = [
+    { href: "/products", label: t("nav.products") },
     { href: "/solutions", label: t("nav.solutions") },
     { href: "/projects", label: t("nav.projects") },
     { href: "/gaps", label: t("nav.gaps") },

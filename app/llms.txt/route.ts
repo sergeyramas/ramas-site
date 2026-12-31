@@ -6,6 +6,7 @@ export function GET() {
   const pages = [
     ["Главная", `${SITE_ORIGIN}/`, "Хаб Сергея Рамаса: решения, проекты, идеи."],
     ["Блог", `${SITE_ORIGIN}/blog`, "Статьи об инфраструктуре, SEO и агентных системах."],
+    ["Продукты", `${SITE_ORIGIN}/products`, "Свои продукты: «Диктофон» для macOS и «ИИ Польза» — Telegram-бот и mini app для разборов YouTube."],
     ["Solutions", `${SITE_ORIGIN}/solutions`, "Упакованные гайды, скиллы и скрипты."],
     ["Projects", `${SITE_ORIGIN}/projects`, "Живые сайты и продукты."],
     ["Ideas", `${SITE_ORIGIN}/ideas`, "Задумки, открытые к обсуждению."],
