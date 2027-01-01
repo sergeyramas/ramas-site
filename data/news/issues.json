@@ -1,6 +1,150 @@
 {
   "issues": [
     {
+      "date": "2027-01-01",
+      "generatedAt": "2027-01-01T08:13:25+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$49 173",
+          "change": "−3.94%",
+          "dir": "down"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 590.22",
+          "change": "−3.35%",
+          "dir": "down"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.92",
+          "change": "−2.08%",
+          "dir": "down"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "AI is coming up with math that even experts find strange",
+              "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+              "source": "TechCrunch",
+              "time": "9 ч назад",
+              "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+              "image": "/news/2027-01-01/a1e8725328.webp"
+            },
+            {
+              "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+              "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+              "source": "TechCrunch",
+              "time": "10 ч назад",
+              "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+              "image": "/news/2027-01-01/787488f77b.webp"
+            }
+          ]
+        },
+        {
+          "id": "crypto",
+          "kicker": "Криптовалюты",
+          "items": [
+            {
+              "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+              "summary": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.",
+              "source": "The Block",
+              "time": "6 ч назад",
+              "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+              "image": "/news/2027-01-01/3a579721d3.jpg"
+            },
+            {
+              "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
+              "summary": "Crypto stocks had a rough 2026. MSTR fell 60% and COIN 58%, while Riot gained on AI data center deals. GEMI and XXII dropped over 90%.",
+              "source": "The Block",
+              "time": "9 ч назад",
+              "url": "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332",
+              "image": "/news/2027-01-01/e7b0ade7fd.jpg"
+            },
+            {
+              "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+              "summary": "CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000.",
+              "source": "The Block",
+              "time": "9 ч назад",
+              "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+              "image": "/news/2027-01-01/a0271c1a15.jpg"
+            },
+            {
+              "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
+              "summary": "Sen. Richard Blumenthal, D-Conn., criticized the prediction market platform for being a \"notorious haven\" for insider trading.",
+              "source": "The Block",
+              "time": "10 ч назад",
+              "url": "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102",
+              "image": "/news/2027-01-01/ffe05d4cdc.jpg"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "At least 60 dead after avalanche buries Kashmir village",
+              "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+              "source": "BBC",
+              "time": "2 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+              "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+              "source": "BBC",
+              "time": "4 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2027-01-01/f98e7f950a.jpg"
+            },
+            {
+              "title": "'The toughest year for Cubans' - BBC reports from Havana",
+              "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+              "source": "BBC",
+              "time": "7 ч назад",
+              "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2027-01-01/4a6f352648.jpg"
+            },
+            {
+              "title": "Trump says US working to get stranded Americans out of Cuba",
+              "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+              "source": "BBC",
+              "time": "6 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2027-01-01/3ccf670547.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$49 173"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 590.22"
+        },
+        {
+          "label": "SOL",
+          "value": "$59.92"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch",
+        "The Block"
+      ]
+    },
+    {
       "date": "2026-12-31",
       "generatedAt": "2026-12-31T08:06:57+04:00",
       "title": "Сводка дня",
