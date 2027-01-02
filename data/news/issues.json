@@ -1,6 +1,143 @@
 {
   "issues": [
     {
+      "date": "2027-01-02",
+      "generatedAt": "2027-01-02T08:05:32+04:00",
+      "title": "Сводка дня",
+      "standfirst": "Искусственный интеллект · Криптовалюты · Главное в мире",
+      "ticker": [
+        {
+          "label": "BTC",
+          "value": "$47 203",
+          "change": "−4.01%",
+          "dir": "down"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 542.08",
+          "change": "−3.10%",
+          "dir": "down"
+        },
+        {
+          "label": "SOL",
+          "value": "$57.94",
+          "change": "−3.45%",
+          "dir": "down"
+        }
+      ],
+      "sections": [
+        {
+          "id": "ai",
+          "kicker": "Искусственный интеллект",
+          "items": [
+            {
+              "title": "How to regain control of your feed if you’re sticking with social media",
+              "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+              "source": "TechCrunch",
+              "time": "10 ч назад",
+              "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+              "image": "/news/2027-01-02/141e9de572.webp"
+            }
+          ]
+        },
+        {
+          "id": "crypto",
+          "kicker": "Криптовалюты",
+          "items": [
+            {
+              "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+              "summary": "One analyst told The Block she is \"cautiously pessimistic\" on the bill's future, viewing it as unlikely to become operational in 2027.",
+              "source": "The Block",
+              "time": "5 ч назад",
+              "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+              "image": "/news/2027-01-02/e547823d81.jpg"
+            },
+            {
+              "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+              "summary": "A look back at the year in crypto VC, liquid funds, and more, through 25 editions of The Funding newsletter.",
+              "source": "The Block",
+              "time": "8 ч назад",
+              "url": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+              "image": "/news/2027-01-02/a35d395bb3.jpg"
+            },
+            {
+              "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+              "summary": "The arrival of more than 100 new lawmakers in the new year is poised to reshape Congress’s approach to digital assets and prediction markets.",
+              "source": "The Block",
+              "time": "10 ч назад",
+              "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+              "image": "/news/2027-01-02/747a8f6167.jpg"
+            },
+            {
+              "title": "Prediction market mania: Where do they go from here?",
+              "summary": "Prediction markets drew record trading activity and investor backing in 2026, but regulatory disputes and liquidity gaps linger into 2027.",
+              "source": "The Block",
+              "time": "13 ч назад",
+              "url": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+              "image": "/news/2027-01-02/0f36f1904f.jpg"
+            }
+          ]
+        },
+        {
+          "id": "world",
+          "kicker": "Главное в мире",
+          "items": [
+            {
+              "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+              "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+              "source": "BBC",
+              "time": "10 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2027-01-02/02eb53c2e0.jpg"
+            },
+            {
+              "title": "Inside Havana shipyard targeted by US strikes",
+              "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+              "source": "BBC",
+              "time": "11 ч назад",
+              "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2027-01-02/707866bd52.png"
+            },
+            {
+              "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+              "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+              "source": "BBC",
+              "time": "10 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2027-01-02/85e3859ab4.jpg"
+            },
+            {
+              "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+              "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+              "source": "BBC",
+              "time": "6 ч назад",
+              "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+              "image": "/news/2027-01-02/b03f61a693.jpg"
+            }
+          ]
+        }
+      ],
+      "numbers": [
+        {
+          "label": "BTC",
+          "value": "$47 203"
+        },
+        {
+          "label": "ETH",
+          "value": "$1 542.08"
+        },
+        {
+          "label": "SOL",
+          "value": "$57.94"
+        }
+      ],
+      "sources": [
+        "BBC",
+        "TechCrunch",
+        "The Block"
+      ]
+    },
+    {
       "date": "2027-01-01",
       "generatedAt": "2027-01-01T08:13:25+04:00",
       "title": "Сводка дня",
